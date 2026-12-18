@@ -2,6 +2,11 @@ name: ci
 
 on:
   pull_request:
+    # sync PRs are opened by the bot with GITHUB_TOKEN -> GitHub suppresses
+    # workflow runs for those events (shows up as "workflow file issue"), and the
+    # sync job has already run pytest + validate.py before opening the PR.
+    branches-ignore:
+      - 'sync/**'
     paths:
       - 'templates/**'
       - 'i18n/**'
