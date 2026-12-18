@@ -5,7 +5,12 @@ import extract as E
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 HBS = re.compile(r"\{\{\{?.*?\}?\}\}", re.S)
-TAG = re.compile(r"<[^>]*>", re.S)
+ATTR_NORM = re.compile(r'\b(title|alt|placeholder|aria-label|value)\s*=\s*"[^"]*"', re.I)
+
+
+def tag_seq(t: str):
+    """Real tags only, with translatable attribute values normalised away."""
+    return [ATTR_NORM.sub(r'\1=""', x.raw) for x in E.tokenize(t) if x.kind == "tag"]
 
 
 def test_restore_double_digit_slots():
@@ -35,5 +40,5 @@ def test_roundtrip_over_baseline():
         for u in sorted(E.extract(en), key=lambda u: -u.start):
             zh = zh[:u.start] + E.restore("中" + u.protected, u.slots) + zh[u.end:]
         assert HBS.findall(en) == HBS.findall(zh), f
-        assert TAG.findall(en) == TAG.findall(zh), f
+        assert tag_seq(en) == tag_seq(zh), f
         assert "⟦" not in zh, f
