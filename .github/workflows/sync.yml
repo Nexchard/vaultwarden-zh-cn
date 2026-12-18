@@ -16,6 +16,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  issues: write
 
 concurrency:
   group: sync-upstream
@@ -54,3 +55,12 @@ jobs:
           BRANCH: sync/${{ steps.sync.outputs.tag }}
           TAG: ${{ steps.sync.outputs.tag }}
         run: bash tools/open_pr.sh
+
+      - name: Open failure issue
+        if: failure() && github.repository == 'Nexchard/vaultwarden-zh-cn'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --repo "$GITHUB_REPOSITORY" --assignee Nexchard \
+            --title "sync failed: $(date -u +%F)" \
+            --body "自动同步失败，日志：${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
