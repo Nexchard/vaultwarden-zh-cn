@@ -1,0 +1,2274 @@
+{
+ "version": 1,
+ "prompt": "v2",
+ "entries": {
+  "bb01bcbc71c58cf2": {
+   "src": "* Date: ⟦0⟧",
+   "zh": "* 日期：⟦0⟧",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "3781b2ff2345e400": {
+   "src": "* Device Name: ⟦0⟧",
+   "zh": "* 设备名称：⟦0⟧",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "73497f16943d6360": {
+   "src": "* Device Type: ⟦0⟧",
+   "zh": "* 设备类型：⟦0⟧",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "d15dd7452e33559b": {
+   "src": "* IP Address: ⟦0⟧",
+   "zh": "* IP 地址：⟦0⟧",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "9ccf7818195ef75d": {
+   "src": "2FA is enabled",
+   "zh": "已启用两步验证",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "c7a003b0d5c50f25": {
+   "src": "2FA⟦0⟧",
+   "zh": "2FA⟦0⟧",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "b4de70ff00f03d77": {
+   "src": "A user (⟦0⟧) recently tried to change their account to use this email address (⟦1⟧). An account already exists with this email (⟦2⟧).",
+   "zh": "某用户（⟦0⟧）最近尝试将账户改为使用此邮箱地址（⟦1⟧）。该邮箱（⟦2⟧）已存在账户。",
+   "n_slots": 3,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "debba966cfc981c3": {
+   "src": "A user (⟦0⟧) recently tried to change their account to use this email address (⟦1⟧). You already have been invited to join Vaultwarden using this address.",
+   "zh": "某用户（⟦0⟧）最近尝试将账户改为使用此邮箱地址（⟦1⟧）。你已被邀请使用该地址加入 Vaultwarden。",
+   "n_slots": 2,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "c3cd636a585b20c4": {
+   "src": "Actions",
+   "zh": "操作",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "e39b21e06e22bdb8": {
+   "src": "Admin account recovery from ⟦0⟧ organization",
+   "zh": "来自 ⟦0⟧ 组织的管理员账户恢复",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "14ead6b6c41aac26": {
+   "src": "All headers and HTTP request responses seem to be ok.",
+   "zh": "所有标头和 HTTP 请求响应似乎都正常。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "66147eff13c29c60": {
+   "src": "An update is available.",
+   "zh": "有可用更新。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "ce7901eb22411a69": {
+   "src": "Any collections and logins being shared with you by this organization will now appear in your Vaultwarden vault at ⟦0⟧.",
+   "zh": "此组织分享给你的所有集合和登录信息现在会出现在你的 Vaultwarden 密码库中（⟦0⟧）。",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "eded2f9184891b4c": {
+   "src": "Any collections and logins being shared with you by this organization will now appear in your Vaultwarden vault. ⟦0⟧ ⟦1⟧Log in⟦2⟧",
+   "zh": "此组织分享给你的所有集合和登录信息现在会出现在你的 Vaultwarden 密码库中。⟦0⟧ ⟦1⟧登录⟦2⟧",
+   "n_slots": 3,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "6771ade6e8965a49": {
+   "src": "Attachments",
+   "zh": "附件数",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "503a1c304996678e": {
+   "src": "Authentication key needed to continue",
+   "zh": "需要认证密钥才能继续",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "6b295419d3023fe4": {
+   "src": "Backup Database",
+   "zh": "备份数据库",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "3b68c59fbc94f92e": {
+   "src": "Before you can re-join this organization you need to set up two-step login on your user account.",
+   "zh": "重新加入此组织前，你需要在用户账户上设置两步登录。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "7dcdca580aba8f72": {
+   "src": "Branched⟦0⟧",
+   "zh": "分支版本⟦0⟧",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "d0df6cdc3902206f": {
+   "src": "Browser NTP Error⟦0⟧",
+   "zh": "浏览器 NTP 错误⟦0⟧",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "3691b34eaaa1648a": {
+   "src": "Browser NTP Ok⟦0⟧",
+   "zh": "浏览器 NTP 正常⟦0⟧",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "2d40279d7707168b": {
+   "src": "Browser and NTP times are more than 15 seconds apart.",
+   "zh": "浏览器与 NTP 时间相差超过 15 秒。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "cbd5fe267193ba83": {
+   "src": "Browser and NTP times are within 15 seconds of each other.",
+   "zh": "浏览器与 NTP 时间相差在 15 秒以内。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "77dfd2135f4db726": {
+   "src": "Cancel",
+   "zh": "取消",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "7b55cbe93348bd78": {
+   "src": "Change Role",
+   "zh": "更改角色",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "5098dd1999a4d41d": {
+   "src": "Checks",
+   "zh": "检查项",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "afae49710677617a": {
+   "src": "Click here to join: ⟦0⟧",
+   "zh": "点击此处加入：⟦0⟧",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "0a2f20df432cae6f": {
+   "src": "Click the link below to delete your account.",
+   "zh": "点击下方链接删除你的账户。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "bbfa773e5a63a5ea": {
+   "src": "Close",
+   "zh": "关闭",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "90348d33a7a1a745": {
+   "src": "Config file could not be loaded and was ignored. Check server logs for details.",
+   "zh": "无法加载配置文件，已忽略。请查看服务器日志了解详情。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "754164850f38c1ec": {
+   "src": "Configuration",
+   "zh": "配置",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "b8521917da041267": {
+   "src": "Configured TZ environment variable",
+   "zh": "已配置 TZ 环境变量",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "73b9652e5239af78": {
+   "src": "Configured to use HTTPS",
+   "zh": "已配置使用 HTTPS",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "4603083f70d6d8ce": {
+   "src": "Copied to clipboard!",
+   "zh": "已复制到剪贴板！",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "a0ff3901767a64bb": {
+   "src": "Copy To Clipboard",
+   "zh": "复制到剪贴板",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "f1c69716be47f3a1": {
+   "src": "Created at",
+   "zh": "创建时间",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "19e281b5f1a5f227": {
+   "src": "DNS (github.com)",
+   "zh": "DNS (github.com)",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "2b1c8b46c8782350": {
+   "src": "DNS Resolving failed. Please fix.",
+   "zh": "DNS 解析失败，请修复。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "221150198f8eee59": {
+   "src": "DNS Resolving works!",
+   "zh": "DNS 解析正常！",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "61074f1c958d6cdd": {
+   "src": "Database",
+   "zh": "数据库",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "78645ed8a2feb715": {
+   "src": "Date & Time (Local)",
+   "zh": "日期与时间（本地）",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "52f7be81e20fd8f8": {
+   "src": "Date & Time (UTC)",
+   "zh": "日期与时间（UTC）",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "79f16bd936d0f4ae": {
+   "src": "Deauthorize sessions",
+   "zh": "撤销会话授权",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "f3379db9fe4b05bb": {
+   "src": "Delete Organization",
+   "zh": "删除组织",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "fc9720437792db6a": {
+   "src": "Delete SSO Association",
+   "zh": "删除 SSO 关联",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "0a0a90f6c5a99223": {
+   "src": "Delete User",
+   "zh": "删除用户",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "f672d5af87513f9d": {
+   "src": "Delete Your Account",
+   "zh": "删除你的账户",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "2524b2bf832d9187": {
+   "src": "Delete Your Account: ⟦0⟧/#/verify-recover-delete?userId=⟦1⟧&token=⟦2⟧&email=⟦3⟧",
+   "zh": "删除你的账户：⟦0⟧/#/verify-recover-delete?userId=⟦1⟧&token=⟦2⟧&email=⟦3⟧",
+   "n_slots": 4,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "4e41c12e6c6223c6": {
+   "src": "Details⟦0⟧",
+   "zh": "详情⟦0⟧",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "3af2279f9e306acd": {
+   "src": "Diagnostics",
+   "zh": "诊断",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "64314c70d7a0770a": {
+   "src": "Disable User",
+   "zh": "停用用户",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "c9b6eb43d52302bc": {
+   "src": "Disabled⟦0⟧",
+   "zh": "已停用⟦0⟧",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "c52515391a9b9e2d": {
+   "src": "Domain configuration",
+   "zh": "域名配置",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "67c6bf8c4f0d183b": {
+   "src": "Email has been verified",
+   "zh": "邮箱已验证",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "5ad0be2da2b73be4": {
+   "src": "Email two factor has been activated as a fallback.",
+   "zh": "已启用邮箱两步验证作为备用方式。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "aa1afe62a661993e": {
+   "src": "Emergency access contact for ⟦0⟧ confirmed",
+   "zh": "⟦0⟧ 的紧急访问联系人已确认",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "3810458f73cdc44e": {
+   "src": "Emergency access contact ⟦0⟧ accepted",
+   "zh": "紧急访问联系人 ⟦0⟧ 已接受",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "abeb2bb3a34a2758": {
+   "src": "Emergency access for ⟦0⟧",
+   "zh": "⟦0⟧ 的紧急访问",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "1ba6cada5ed414a9": {
+   "src": "Emergency access request by ⟦0⟧ granted",
+   "zh": "⟦0⟧ 的紧急访问请求已获批准",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "d8dbcb2ad8fdcea6": {
+   "src": "Emergency access request by ⟦0⟧ initiated",
+   "zh": "⟦0⟧ 发起的紧急访问请求",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "f6decc506aa595b5": {
+   "src": "Emergency access request by ⟦0⟧ is pending",
+   "zh": "⟦0⟧ 的紧急访问请求待处理",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "be4438dc6150286b": {
+   "src": "Emergency access request for ⟦0⟧ approved",
+   "zh": "对 ⟦0⟧ 的紧急访问请求已批准",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "7240f87ed39a9362": {
+   "src": "Emergency access request to ⟦0⟧ rejected",
+   "zh": "发往 ⟦0⟧ 的紧急访问请求已被拒绝",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "6b61da0fdc10df15": {
+   "src": "Enable User",
+   "zh": "启用用户",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "2b9eceb7a86a9f57": {
+   "src": "Enter",
+   "zh": "进入",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "28d728382b412bbb": {
+   "src": "Enter admin token",
+   "zh": "输入管理员 Token",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "2561af4e3ae4688b": {
+   "src": "Enter email",
+   "zh": "输入邮箱",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "5ae8d89f00a6137d": {
+   "src": "Enter test email",
+   "zh": "输入测试邮箱",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "f056d0d56afcad71": {
+   "src": "Entries",
+   "zh": "条目数",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "8715569bc7e5d39a": {
+   "src": "Environment variables are valid",
+   "zh": "环境变量有效",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "41cc27e949eb6b16": {
+   "src": "Error⟦0⟧",
+   "zh": "错误⟦0⟧",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "dd743fdda269630e": {
+   "src": "Force all clients to fetch new data next time they connect. Useful after restoring a backup to remove any stale data.",
+   "zh": "强制所有客户端在下次连接时获取新数据。在恢复备份后可用于清除任何过期数据。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "fcada26ea646b12b": {
+   "src": "Force clients to resync",
+   "zh": "强制客户端重新同步",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "83563e9d3caf4265": {
+   "src": "Generate Support String",
+   "zh": "生成支持字符串",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "5442e2b64fa09764": {
+   "src": "GitHub",
+   "zh": "GitHub",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "19625bcded642c83": {
+   "src": "Github: https://github.com/dani-garcia/vaultwarden",
+   "zh": "Github：https://github.com/dani-garcia/vaultwarden",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "12e2626ac1713c19": {
+   "src": "HTTP Response validation",
+   "zh": "HTTP 响应验证",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "013b7ef2c1fdcd76": {
+   "src": "HTTPS⟦0⟧",
+   "zh": "HTTPS⟦0⟧",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "e7978aa0e28ad661": {
+   "src": "IP Header found.",
+   "zh": "已找到 IP 请求头。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "d922a54f5f623f8c": {
+   "src": "IP header",
+   "zh": "IP 请求头",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "07a1a8e402da3cb6": {
+   "src": "IP_HEADER config seems to be invalid. IP's in the log could be invalid. Please fix.",
+   "zh": "IP_HEADER 配置似乎无效。日志中的 IP 可能不正确，请修复。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "731b54da2341b4d9": {
+   "src": "IP_HEADER config seems to be valid.",
+   "zh": "IP_HEADER 配置似乎有效。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "d819fc2756b2e7e7": {
+   "src": "If this was not you or someone you authorized, then you should change your master password as soon as possible, as it is likely to be compromised.",
+   "zh": "如果这不是你本人或你授权的人所为，请尽快更改主密码，因为它很可能已经泄露。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "e305b63d0421beab": {
+   "src": "If you cannot remember your master password, there is no way to recover your data. The only option to gain access to your account again is to delete the account ( ⟦0⟧/#/recover-delete ) so that you can register again and start over. All data associated with your account will be deleted.",
+   "zh": "如果无法记起主密码，就无法恢复你的数据。重新访问账户的唯一选择是删除账户（ ⟦0⟧/#/recover-delete ），之后可以重新注册并从头开始。与你账户关联的所有数据都将被删除。",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "8c509adaa08797d8": {
+   "src": "If you cannot remember your master password, there is no way to recover your data. The only option to gain access to your account again is to ⟦0⟧delete the account⟦1⟧ so that you can register again and start over. All data associated with your account will be deleted.",
+   "zh": "如果无法记起主密码，就无法恢复你的数据。重新访问账户的唯一选择是⟦0⟧删除账户⟦1⟧，之后可以重新注册并从头开始。与你账户关联的所有数据都将被删除。",
+   "n_slots": 2,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "993e92554db5c72e": {
+   "src": "If you did not initiate this request, please reach out to your administrator immediately.",
+   "zh": "如果此请求并非你本人发起，请立即联系管理员。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "47c78be00ae61a07": {
+   "src": "If you did not perform this action, you should immediately take steps to secure your account.",
+   "zh": "如果这不是你执行的操作，请立即采取措施保护你的账户。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "6e72a636abfb528f": {
+   "src": "If you did not request this email to delete your account, you can safely ignore this email.",
+   "zh": "如果你没有申请删除账户，可以安全地忽略此邮件。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "79ec3213859c0dc5": {
+   "src": "If you did not request to create an account, you can safely ignore this email.",
+   "zh": "如果你没有请求创建账户，可以安全地忽略此邮件。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "c2f8cb386329435f": {
+   "src": "If you did not request to verify your account, you can safely ignore this email.",
+   "zh": "如果你没有请求验证账户，可以安全地忽略此邮件。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "1b8a89dca8393d97": {
+   "src": "If you did not request your master password hint you can safely ignore this email.",
+   "zh": "如果你没有请求过主密码提示，可以放心忽略此邮件。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "3ceb0463d7d8c482": {
+   "src": "If you did not try to change an email address, contact your administrator.",
+   "zh": "如果你没有尝试更改邮箱地址，请联系管理员。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "14cfb43200c8ea8f": {
+   "src": "If you did not try to change your email address, contact your administrator.",
+   "zh": "如果你没有尝试更改邮箱地址，请联系管理员。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "b37984460a946584": {
+   "src": "If you do not wish to become an emergency contact for ⟦0⟧, you can safely ignore this email.",
+   "zh": "如果你不想成为 ⟦0⟧ 的紧急联系人，可以放心忽略此邮件。",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "c7e41b94fa5f6530": {
+   "src": "If you do not wish to confirm this user, you can also remove them from the organization on the same page.",
+   "zh": "如果你不想确认此用户，也可以在同一页面将其从组织中移除。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "f29c67ec2237290f": {
+   "src": "If you do not wish to confirm this user, you can also remove them on the same page.",
+   "zh": "如果你不希望确认此用户，也可以在同一页面将其移除。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "772e66cefc3cb932": {
+   "src": "If you do not wish to join this organization, you can safely ignore this email.",
+   "zh": "如果你不想加入此组织，可以放心忽略此邮件。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "0abcc39ce0e701d2": {
+   "src": "If you do nothing, the request will automatically be approved after ⟦0⟧ day(s).",
+   "zh": "如果你不做任何操作，该请求将在 ⟦0⟧ 天后自动批准。",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "e5313a38237b43c6": {
+   "src": "If you do nothing, the request will automatically be approved after ⟦0⟧⟦1⟧⟦2⟧ day(s).",
+   "zh": "如果你不做任何操作，该请求将在 ⟦0⟧⟦1⟧⟦2⟧ 天后自动批准。",
+   "n_slots": 3,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "97c6b2455fbe4215": {
+   "src": "If you need support please check the following links first before you create a new issue: ⟦0⟧Vaultwarden Forum⟦1⟧ | ⟦2⟧Github Discussions⟦3⟧",
+   "zh": "如果需要支持，请先查看以下链接再创建新 issue：⟦0⟧Vaultwarden 论坛⟦1⟧ | ⟦2⟧Github 讨论⟦3⟧",
+   "n_slots": 4,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "dfbe69f5eee0f8da": {
+   "src": "Incomplete Two-Step Login From ⟦0⟧",
+   "zh": "来自 ⟦0⟧ 的两步登录未完成",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "55eb881a9a8ccce1": {
+   "src": "Internet access",
+   "zh": "互联网访问",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "dda6f2eba4167455": {
+   "src": "Internet access goes via a proxy (HTTPS_PROXY or HTTP_PROXY is configured).",
+   "zh": "通过代理访问互联网（已配置 HTTPS_PROXY 或 HTTP_PROXY）。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "67f543c58ad7ed86": {
+   "src": "Internet access via a proxy",
+   "zh": "通过代理访问互联网",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "c7591467e84a11f6": {
+   "src": "Invalid Feature Flags",
+   "zh": "无效功能标志",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "47704c0993e1908c": {
+   "src": "Invitation to ⟦0⟧ accepted",
+   "zh": "加入 ⟦0⟧ 的邀请已被接受",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "8405e33c95b0ca05": {
+   "src": "Invitation to ⟦0⟧ confirmed",
+   "zh": "加入 ⟦0⟧ 的邀请已确认",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "b136609f06840334": {
+   "src": "Invite",
+   "zh": "邀请",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "30d4746253077ded": {
+   "src": "Invite User",
+   "zh": "邀请用户",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "be8d43619f6f69b0": {
+   "src": "Invited⟦0⟧",
+   "zh": "已邀请⟦0⟧",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "dd1241cf76f9477c": {
+   "src": "Join ⟦0⟧",
+   "zh": "加入 ⟦0⟧",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "0eb2b938ad2e7d79": {
+   "src": "Last Active",
+   "zh": "最后活跃",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "ea92bba2ad061ae3": {
+   "src": "Latest version is installed.",
+   "zh": "已安装最新版本。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "85e0d76c9a487399": {
+   "src": "Log in to the web vault: ⟦0⟧",
+   "zh": "登录网页密码库：⟦0⟧",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "ed07a20f2b769af0": {
+   "src": "Match⟦0⟧",
+   "zh": "匹配⟦0⟧",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "0a893ece8e469a3c": {
+   "src": "Misc",
+   "zh": "其他",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "08e8f858379a0561": {
+   "src": "NOTE: These options can't be modified in the editor because they would require the server to be restarted. To modify them, you need to set the correct environment variables when launching the server. You can check the variable names in the tooltips of each option.",
+   "zh": "注意：这些选项无法在编辑器中修改，因为修改它们需要重启服务器。要修改它们，需要在启动服务器时设置正确的环境变量。可以在各选项的工具提示中查看变量名。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "bdb6ab560bf7a06a": {
+   "src": "New Device Logged In From ⟦0⟧",
+   "zh": "来自 ⟦0⟧ 的新设备登录",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "d542436cb3ed8e6a": {
+   "src": "No HTTPS⟦0⟧",
+   "zh": "未启用 HTTPS⟦0⟧",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "b0a4c87f5a8189be": {
+   "src": "No IP Header found.",
+   "zh": "未找到 IP 请求头。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "0b49c76be20405f8": {
+   "src": "No Match⟦0⟧",
+   "zh": "不匹配⟦0⟧",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "9ec3b2eae2c7ad05": {
+   "src": "Not configured to use HTTPS.&#013;&#010;Some features may not work as expected!",
+   "zh": "未配置使用 HTTPS。&#013;&#010;某些功能可能无法正常工作！",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "cf42bcc76a049bb0": {
+   "src": "OS/Arch",
+   "zh": "操作系统/架构",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "8e040c7bed286a0a": {
+   "src": "Ok⟦0⟧",
+   "zh": "正常⟦0⟧",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "0fbb0633cf25a873": {
+   "src": "Once that is done you can change the email address of your existing account to this address. Any invitation would have to be redone.",
+   "zh": "完成后，你可以将现有账户的邮箱地址更改为此地址。所有邀请都需要重新发起。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "519255ae1f74ffc5": {
+   "src": "Organization",
+   "zh": "组织",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "07605242f7a070b4": {
+   "src": "Organizations",
+   "zh": "组织",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "f08f180be8c593a2": {
+   "src": "Page not found!",
+   "zh": "页面未找到！",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "2a5b72e819aa6c9a": {
+   "src": "Please log in via ⟦0⟧ to the vaultwarden server and confirm them from the organization management page.",
+   "zh": "请通过 ⟦0⟧ 登录 Vaultwarden 服务器，并在组织管理页面中确认该用户。",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "e0ad44d92846bc1b": {
+   "src": "Please provide a valid email address",
+   "zh": "请提供有效的邮箱地址",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "1831e8b9c6739bf1": {
+   "src": "Please ⟦0⟧log in⟦1⟧ to the vaultwarden server and confirm them from the organization management page.",
+   "zh": "请⟦0⟧登录⟦1⟧ Vaultwarden 服务器，并在组织管理页面中确认该用户。",
+   "n_slots": 2,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "bec739af2811c5a2": {
+   "src": "Pre-Release⟦0⟧",
+   "zh": "预发布⟦0⟧",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "3ba196beae5af55d": {
+   "src": "Read-Only Config",
+   "zh": "只读配置",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "b2c0e6762ad42821": {
+   "src": "Registered Users",
+   "zh": "已注册用户",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "48aba92092f5ae6a": {
+   "src": "Reload organizations",
+   "zh": "重新加载组织",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "52891dbc7c18a1e6": {
+   "src": "Reload users",
+   "zh": "重新加载用户",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "4a76592d21265ba7": {
+   "src": "Remove all 2FA",
+   "zh": "移除全部两步验证",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "455fa212583cbfec": {
+   "src": "Request account deletion: ⟦0⟧/#/recover-delete",
+   "zh": "申请删除账户：⟦0⟧/#/recover-delete",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "451abe5edbb5fdde": {
+   "src": "Resend invite",
+   "zh": "重新发送邀请",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "7871b34ddab1a492": {
+   "src": "Reset defaults",
+   "zh": "重置为默认值",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "eb3dd7f25746a4d0": {
+   "src": "Return to the web vault?",
+   "zh": "返回 Web 密码库？",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "ce1f11374020ba4a": {
+   "src": "Running within a container",
+   "zh": "运行于容器中",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "3fd13284ee85bf76": {
+   "src": "SSO Identifier",
+   "zh": "SSO 标识符",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "efc007a393f66cdb": {
+   "src": "Save",
+   "zh": "保存",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "2c5fcc914c8df84e": {
+   "src": "Send a test email to given email address",
+   "zh": "发送测试邮件到指定邮箱地址",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "fc552c754dd8f66b": {
+   "src": "Send test email",
+   "zh": "发送测试邮件",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "bceb25e76a3e3c79": {
+   "src": "Server Installed",
+   "zh": "服务器已安装版本",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "cdca5d6f629c4a9a": {
+   "src": "Server Latest",
+   "zh": "服务器最新版本",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "ad547b54b6635625": {
+   "src": "Server NTP Error⟦0⟧",
+   "zh": "服务器 NTP 错误⟦0⟧",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "a01f5a1664c8bb62": {
+   "src": "Server NTP Ok⟦0⟧",
+   "zh": "服务器 NTP 正常⟦0⟧",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "22fbd65fab2719d2": {
+   "src": "Server and NTP times are more than 15 seconds apart.",
+   "zh": "服务器与 NTP 时间相差超过 15 秒。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "bde7fb77f2305494": {
+   "src": "Server and NTP times are within 15 seconds of each other.",
+   "zh": "服务器与 NTP 时间相差在 15 秒以内。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "63c042a567a5f956": {
+   "src": "Server and browser times are more than 15 seconds apart.",
+   "zh": "服务器与浏览器时间相差超过 15 秒。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "a1591f637361cbca": {
+   "src": "Server and browser times are within 15 seconds of each other.",
+   "zh": "服务器与浏览器时间相差在 15 秒以内。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "88cba9839c628a74": {
+   "src": "Server/Browser Error⟦0⟧",
+   "zh": "服务器/浏览器错误⟦0⟧",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "4c5d400825139be8": {
+   "src": "Server/Browser Ok⟦0⟧",
+   "zh": "服务器/浏览器正常⟦0⟧",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "676d8f99b3084e09": {
+   "src": "Show/hide",
+   "zh": "显示/隐藏",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "3f526dab484b4b4d": {
+   "src": "Some feature flags are invalid or outdated!",
+   "zh": "某些功能标志无效或已过时！",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "e7540c7d61f4701a": {
+   "src": "Some headers or HTTP request responses return invalid data!",
+   "zh": "某些标头或 HTTP 请求响应返回了无效数据！",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "17e2cadd27c068a6": {
+   "src": "Someone attempted to log into your account with the correct master password, but did not provide the correct token or action required to complete the two-step login process within ⟦0⟧ minutes of the initial login attempt.",
+   "zh": "有人使用正确的主密码尝试登录你的账户，但未在初始登录尝试后的 ⟦0⟧ 分钟内提供完成两步登录流程所需的正确 Token 或操作。",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "1e5df22f824bc15b": {
+   "src": "Sorry, but the page you were looking for could not be found.",
+   "zh": "抱歉，找不到你要找的页面。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "02a4513405283d5f": {
+   "src": "Sorry, you have no password hint...",
+   "zh": "抱歉，你没有设置密码提示……",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "f32d5a3b17e61429": {
+   "src": "Support",
+   "zh": "支持",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "4c956a4f86d52ac6": {
+   "src": "Thank you for creating an account at ⟦0⟧. Before you can login with your new account, you must verify this email address by clicking the link below.",
+   "zh": "感谢你在 ⟦0⟧ 创建账户。在使用新账户登录之前，你必须点击下方链接验证此邮箱地址。",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "fd4ea36dc9e0917f": {
+   "src": "Thank you for creating an account at ⟦0⟧. You may now log in with your new account.",
+   "zh": "感谢你在 ⟦0⟧ 创建账户。现在你可以使用新账户登录。",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "871de9217677e338": {
+   "src": "Thank you for creating an account at ⟦0⟧⟦1⟧⟦2⟧. Before you can login with your new account, you must verify this email address by clicking the link below.",
+   "zh": "感谢你在 ⟦0⟧⟦1⟧⟦2⟧ 创建账户。在使用新账户登录之前，你必须点击下方链接验证此邮箱地址。",
+   "n_slots": 3,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "59156c3635fbe901": {
+   "src": "Thank you for creating an account at ⟦0⟧⟦1⟧⟦2⟧. You may now log in with your new account.",
+   "zh": "感谢你在 ⟦0⟧⟦1⟧⟦2⟧ 创建账户。现在你可以使用新账户登录。",
+   "n_slots": 3,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "da8de14769193522": {
+   "src": "The domain variable does not match the browser location.&#013;&#010;The domain variable does not seem to be configured correctly.&#013;&#010;Some features may not work as expected!",
+   "zh": "域变量与浏览器位置不匹配。&#013;&#010;域变量似乎未正确配置。&#013;&#010;某些功能可能无法正常工作！",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "9dcdc177bca50048": {
+   "src": "The domain variable matches the browser location and seems to be configured correctly.",
+   "zh": "domain 变量与浏览器地址一致，配置似乎正确。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "aace3f118e21d4d7": {
+   "src": "The master password for ⟦0⟧ has been changed.",
+   "zh": "⟦0⟧ 的主密码已更改。",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "0b3956067440d9e3": {
+   "src": "The master password for ⟦0⟧⟦1⟧⟦2⟧ has been changed.",
+   "zh": "⟦0⟧⟦1⟧⟦2⟧ 的主密码已更改。",
+   "n_slots": 3,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "6b6c23cd08571a40": {
+   "src": "There seems to be no internet access. Please fix.",
+   "zh": "似乎无法访问互联网，请修复。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "87b7548485983341": {
+   "src": "This email is to notify you that you have been confirmed as a user of ⟦0⟧.",
+   "zh": "此邮件通知你，你已被确认为 ⟦0⟧ 的用户。",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "500cba2365c618b7": {
+   "src": "This email is to notify you that you have been confirmed as a user of ⟦0⟧⟦1⟧⟦2⟧.",
+   "zh": "此邮件通知你，你已被确认为 ⟦0⟧⟦1⟧⟦2⟧ 的用户。",
+   "n_slots": 3,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "26192754e13a9209": {
+   "src": "This email is to notify you that you have been confirmed as an emergency access contact for *⟦0⟧*.",
+   "zh": "本邮件通知你，你已被确认为 *⟦0⟧* 的紧急访问联系人。",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "f03baea8e7ae87e4": {
+   "src": "This email is to notify you that you have been confirmed as an emergency access contact for ⟦0⟧⟦1⟧⟦2⟧.",
+   "zh": "本邮件通知你，你已被确认为 ⟦0⟧⟦1⟧⟦2⟧ 的紧急访问联系人。",
+   "n_slots": 3,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "f24692a87eb80fc2": {
+   "src": "This email is to notify you that ⟦0⟧ has accepted your invitation to become an emergency access contact.",
+   "zh": "本邮件通知你，⟦0⟧ 已接受你的邀请，成为紧急访问联系人。",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "fda7e14cd6999b57": {
+   "src": "This email is to notify you that ⟦0⟧ has accepted your invitation to join ⟦1⟧.",
+   "zh": "此邮件通知你，⟦0⟧ 已接受你加入 ⟦1⟧ 的邀请。",
+   "n_slots": 2,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "f9a878f9a90bff8a": {
+   "src": "This email is to notify you that ⟦0⟧ has accepted your invitation to join ⟦1⟧⟦2⟧⟦3⟧.",
+   "zh": "此邮件通知你，⟦0⟧ 已接受你加入 ⟦1⟧⟦2⟧⟦3⟧ 的邀请。",
+   "n_slots": 4,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "43f5c7afe241120f": {
+   "src": "This is a branched version.",
+   "zh": "这是分支版本。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "149ac0deb83c7ce3": {
+   "src": "This is a test email to verify the SMTP configuration for ⟦0⟧.",
+   "zh": "这是一封测试邮件，用于验证 ⟦0⟧ 的 SMTP 配置。",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "97cb975b0c2455af": {
+   "src": "This is a test email to verify the SMTP configuration for ⟦0⟧⟦1⟧⟦2⟧.",
+   "zh": "这是一封测试邮件，用于验证 ⟦0⟧⟦1⟧⟦2⟧ 的 SMTP 配置。",
+   "n_slots": 3,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "a194289c332284c9": {
+   "src": "To change your email address you first would have to delete the account associated with this email address (⟦0⟧):",
+   "zh": "要更改邮箱地址，你需要先删除与此邮箱地址（⟦0⟧）关联的账户：",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "71e41f05c97b29af": {
+   "src": "To change your email address you first would have to delete the account associated with this email address (⟦0⟧): ⟦1⟧ Request account deletion ⟦2⟧",
+   "zh": "要更改邮箱地址，你需要先删除与此邮箱地址（⟦0⟧）关联的账户：⟦1⟧申请删除账户⟦2⟧",
+   "n_slots": 3,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "a30e3762c8d63bcd": {
+   "src": "To confirm this user, log into the web vault (⟦0⟧), go to settings and confirm the user.",
+   "zh": "要确认此用户，请登录网页密码库（⟦0⟧），进入设置并确认该用户。",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "0064c58eae3ecb0a": {
+   "src": "To confirm this user, log into the ⟦0⟧web vault⟦1⟧, go to settings and confirm the user.",
+   "zh": "要确认此用户，请登录 ⟦0⟧网页密码库⟦1⟧，进入设置并确认该用户。",
+   "n_slots": 2,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "7c7d3fb4f442566f": {
+   "src": "To finalize changing your email address enter the following code in web vault: ⟦0⟧",
+   "zh": "要完成邮箱地址变更，请在网页密码库中输入以下验证码：⟦0⟧",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "7d097ad7f2089d74": {
+   "src": "To finalize changing your email address enter the following code in web vault: ⟦0⟧⟦1⟧⟦2⟧",
+   "zh": "要完成邮箱地址变更，请在网页密码库中输入以下验证码：⟦0⟧⟦1⟧⟦2⟧",
+   "n_slots": 3,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "1ec0b00d7e4a7ebd": {
+   "src": "Toggle navigation",
+   "zh": "切换导航",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "bf5b81a67fecbad1": {
+   "src": "Toggle theme (auto)",
+   "zh": "切换主题（自动）",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "c8ae53622a5d02a5": {
+   "src": "Two-Step Login Recovered From ⟦0⟧",
+   "zh": "已从 ⟦0⟧ 恢复两步登录",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "55366c9a95f5a7da": {
+   "src": "Two-step login on your account has been disabled by using the account's recovery code.",
+   "zh": "已使用账户的恢复代码禁用了你账户的两步登录。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "0b9016807e7ad4f7": {
+   "src": "Unable to determine latest version.",
+   "zh": "无法确定最新版本。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "f406c4b55776f338": {
+   "src": "Unknown⟦0⟧",
+   "zh": "未知⟦0⟧",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "c811ba505b815c3d": {
+   "src": "Update⟦0⟧",
+   "zh": "更新⟦0⟧",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "dd14037fb0aea925": {
+   "src": "Use this code to complete logging in with Vaultwarden.",
+   "zh": "使用此验证码完成 Vaultwarden 登录。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "27f4e13c490a9358": {
+   "src": "Use this code to complete the protected action in Vaultwarden.",
+   "zh": "使用此验证码完成 Vaultwarden 中的受保护操作。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "9f8a2389a20ca075": {
+   "src": "User",
+   "zh": "用户",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "c94246033428d7c5": {
+   "src": "User is disabled",
+   "zh": "用户已停用",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "aa64e35ea9ef1de2": {
+   "src": "User is invited",
+   "zh": "用户已被邀请",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "57f2b181d0a5e79a": {
+   "src": "Users",
+   "zh": "用户",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "55be6b176e914d96": {
+   "src": "Uses a reverse proxy",
+   "zh": "使用反向代理",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "ad7a55e64df96bc9": {
+   "src": "Uses config.json",
+   "zh": "使用 config.json",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "aeefc02f68676d35": {
+   "src": "Uses custom templates",
+   "zh": "使用自定义模板",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "fc066319c2336230": {
+   "src": "Vaultwarden",
+   "zh": "Vaultwarden",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "e2befb1b239983d1": {
+   "src": "Vaultwarden (unofficial Bitwarden&reg; server)",
+   "zh": "Vaultwarden（非官方 Bitwarden&reg; 服务器）",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "9530ad79bb3471d3": {
+   "src": "Vaultwarden Admin Panel",
+   "zh": "Vaultwarden 管理面板",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "5a37e9cbcaadadd9": {
+   "src": "Vaultwarden Login Verification Code",
+   "zh": "Vaultwarden 登录验证码",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "47cbf048253b25a0": {
+   "src": "Vaultwarden SMTP Test",
+   "zh": "Vaultwarden SMTP 测试",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "4c7d157327792b11": {
+   "src": "Verified⟦0⟧",
+   "zh": "已验证⟦0⟧",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "d6938f0b17569735": {
+   "src": "Verify Email Address Now: ⟦0⟧",
+   "zh": "立即验证邮箱地址：⟦0⟧",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "507c2f2be7110ae1": {
+   "src": "Verify Email Address Now: ⟦0⟧/#/verify-email/?userId=⟦1⟧&token=⟦2⟧",
+   "zh": "立即验证邮箱地址：⟦0⟧/#/verify-email/?userId=⟦1⟧&token=⟦2⟧",
+   "n_slots": 3,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "05fd7ad0fff6d6bf": {
+   "src": "Verify Your Email",
+   "zh": "验证邮箱",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "8d8164a1fc9fc2db": {
+   "src": "Verify this email address for your account by clicking the link below.",
+   "zh": "点击下方链接，为你的账户验证此邮箱地址。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "335c50445986a933": {
+   "src": "Verify this email address to finish creating your account by clicking the link below.",
+   "zh": "点击下方链接验证此邮箱地址，完成账户创建。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "a239107ef28f6efe": {
+   "src": "Versions",
+   "zh": "版本",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "7eff6f089e17f683": {
+   "src": "WARNING: This function only creates a backup copy of the SQLite database. This does not include any configuration or file attachment data that may also be needed to fully restore a vaultwarden instance. For details on how to perform complete backups, refer to the wiki page on ⟦0⟧backups⟦1⟧.",
+   "zh": "警告：此功能仅创建 SQLite 数据库的备份副本。这不包含完整恢复 Vaultwarden 实例可能需要的任何配置或文件附件数据。有关如何执行完整备份的详细信息，请参阅 wiki 上的⟦0⟧备份⟦1⟧页面。",
+   "n_slots": 2,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "e58f3650a661efa8": {
+   "src": "Warning⟦0⟧",
+   "zh": "警告⟦0⟧",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "c877c04a307281d5": {
+   "src": "We have direct internet access, no outgoing proxy configured.",
+   "zh": "可直接访问互联网，未配置出站代理。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "fa8eaebad8e6fbdb": {
+   "src": "We have internet access!",
+   "zh": "可以访问互联网！",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "3b716504aa58c184": {
+   "src": "Web Installed",
+   "zh": "Web 已安装",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "00305072736c9f1f": {
+   "src": "Web Latest",
+   "zh": "Web 最新版本",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "e8a13120ec270c6d": {
+   "src": "Websocket connection error, validate your reverse proxy configuration!",
+   "zh": "Websocket 连接错误，请检查反向代理配置！",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "e206d057a117ef28": {
+   "src": "Websocket connection is working.",
+   "zh": "Websocket 连接正常。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "542a53971f06a389": {
+   "src": "Websocket connections are disabled (ENABLE_WEBSOCKET is false).",
+   "zh": "Websocket 连接已禁用（ENABLE_WEBSOCKET 为 false）。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "54ae7a9d72e08eec": {
+   "src": "Websocket connections are enabled (ENABLE_WEBSOCKET is true).",
+   "zh": "Websocket 连接已启用（ENABLE_WEBSOCKET 为 true）。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "7502175bb51a888e": {
+   "src": "Websocket enabled",
+   "zh": "Websocket 已启用",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "ca4f9dcf204e2037": {
+   "src": "Welcome",
+   "zh": "欢迎",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "9afda91e5b264835": {
+   "src": "When you can read this email it is probably configured correctly.",
+   "zh": "如果你能读到这封邮件，说明配置很可能正确。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "4235473ca740ae4d": {
+   "src": "You (or someone) recently requested your master password hint.",
+   "zh": "你（或其他人）最近请求了你的主密码提示。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "abda633e7e485361": {
+   "src": "You (or someone) recently requested your master password hint. Unfortunately, your account does not have a master password hint.",
+   "zh": "你（或其他人）最近请求了你的主密码提示。很遗憾，你的账户没有设置主密码提示。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "576b4b7a13b281b6": {
+   "src": "You (or someone) recently requested your master password hint. Unfortunately, your account does not have a master password hint. ⟦0⟧",
+   "zh": "你（或其他人）最近请求了你的主密码提示。很遗憾，你的账户没有设置主密码提示。⟦0⟧",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "8c69dcb63987a4ad": {
+   "src": "You are using a plain text `ADMIN_TOKEN` which is insecure.⟦0⟧ Please generate a secure Argon2 PHC string by using `vaultwarden hash` or `argon2`.⟦1⟧ See: ⟦2⟧Enabling admin page - Secure the `ADMIN_TOKEN`⟦3⟧",
+   "zh": "你正在使用明文 `ADMIN_TOKEN`，这并不安全。⟦0⟧请使用 `vaultwarden hash` 或 `argon2` 生成安全的 Argon2 PHC 字符串。⟦1⟧参见：⟦2⟧启用管理页面 - 保护 `ADMIN_TOKEN`⟦3⟧",
+   "n_slots": 4,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "2cbcb215f7bb4fcb": {
+   "src": "You are using a pre-release version.",
+   "zh": "正在使用预发布版本。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "1f218a574246e7f4": {
+   "src": "You can deauthorize all devices that have access to your account from the web vault ( ⟦0⟧ ) under Settings > My Account > Deauthorize Sessions.",
+   "zh": "你可以在网页密码库（⟦0⟧）中，通过 设置 > 我的账户 > 取消授权会话，取消所有可访问你账户的设备的授权。",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "3228c9c938dfbfb8": {
+   "src": "You can deauthorize all devices that have access to your account from the ⟦0⟧web vault⟦1⟧ under Settings > My Account > Deauthorize Sessions.",
+   "zh": "你可以在⟦0⟧网页密码库⟦1⟧中，通过 设置 > 我的账户 > 取消授权会话，取消所有可访问你账户的设备的授权。",
+   "n_slots": 2,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "3a71ec9d78d7e9e1": {
+   "src": "You can enable two-step login in your account settings.",
+   "zh": "你可以在账户设置中启用两步登录。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "271087d17ce5918a": {
+   "src": "You can now initiate emergency access requests from the web vault (⟦0⟧).",
+   "zh": "你现在可以从网页密码库（⟦0⟧）发起紧急访问请求。",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "cc40de2cf7ebd4dc": {
+   "src": "You can now initiate emergency access requests from the ⟦0⟧web vault⟦1⟧.",
+   "zh": "你现在可以从⟦0⟧网页密码库⟦1⟧发起紧急访问请求。",
+   "n_slots": 2,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "1ca8b22b22e194c8": {
+   "src": "You can use the button below to pre-generate a string which you can copy/paste on either the Forum or when Creating a new issue at Github.⟦0⟧ We try to hide the most sensitive values from the generated support string by default, but please verify if there is nothing in there which you want to hide!⟦1⟧",
+   "zh": "你可以使用下方按钮预先生成一个字符串，复制/粘贴到论坛或在 Github 上创建新 issue 时使用。⟦0⟧ 默认情况下我们会尽量隐藏生成的支持字符串中的敏感值，但请确认其中没有你想隐藏的内容！⟦1⟧",
+   "n_slots": 2,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "bf165db567b155b1": {
+   "src": "You can ⟦0⟧return to the web-vault⟦1⟧, or ⟦2⟧contact us⟦3⟧.",
+   "zh": "你可以⟦0⟧返回 Web 密码库⟦1⟧，或⟦2⟧联系我们⟦3⟧。",
+   "n_slots": 4,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "4595863aec727724": {
+   "src": "You have been invited to become an emergency contact for ⟦0⟧. To accept this invite, click the following link:",
+   "zh": "你已被邀请成为 ⟦0⟧ 的紧急联系人。要接受此邀请，请点击以下链接：",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "9b8b793dbd8caa0d": {
+   "src": "You have been invited to become an emergency contact for ⟦0⟧⟦1⟧⟦2⟧.",
+   "zh": "你已被邀请成为 ⟦0⟧⟦1⟧⟦2⟧ 的紧急联系人。",
+   "n_slots": 3,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "986a0f2d096aadc4": {
+   "src": "You have been invited to join the *⟦0⟧* organization.",
+   "zh": "你已被邀请加入 *⟦0⟧* 组织。",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "de1aaff233176516": {
+   "src": "You have been invited to join the ⟦0⟧⟦1⟧⟦2⟧ organization.",
+   "zh": "你已被邀请加入 ⟦0⟧⟦1⟧⟦2⟧ 组织。",
+   "n_slots": 3,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "385158adfb28fc42": {
+   "src": "Your Email Change",
+   "zh": "邮箱更改",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "b1a3507595f50e3e": {
+   "src": "Your Email Changed",
+   "zh": "邮箱已更改",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "27a8b636102e9cc0": {
+   "src": "Your Vaultwarden Verification Code",
+   "zh": "你的 Vaultwarden 验证码",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "dc5d3ee3d56ad834": {
+   "src": "Your access to the *⟦0⟧* organization has been revoked because you are a part of another organization. The ⟦1⟧ organization has enabled a policy that prevents users from being a part of multiple organizations. Before your access can be restored you need to leave all other organizations or join with a different account.",
+   "zh": "由于你已是另一个组织的成员，你对 *⟦0⟧* 组织的访问权限已被撤销。⟦1⟧ 组织已启用了一项策略，禁止用户同时属于多个组织。在恢复访问权限之前，你需要退出所有其他组织，或使用其他账户加入。",
+   "n_slots": 2,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "4bd38c58409742f4": {
+   "src": "Your access to the ⟦0⟧⟦1⟧⟦2⟧ organization has been revoked because you are a part of another organization. The ⟦3⟧ organization has enabled a policy that prevents users from being a part of multiple organizations. Before your access can be restored you need to leave all other organizations or join with a different account.",
+   "zh": "由于你已是另一个组织的成员，你对 ⟦0⟧⟦1⟧⟦2⟧ 组织的访问权限已被撤销。⟦3⟧ 组织已启用了一项策略，禁止用户同时属于多个组织。在恢复访问权限之前，你需要退出所有其他组织，或使用其他账户加入。",
+   "n_slots": 4,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "84045f32ebf33c12": {
+   "src": "Your access to ⟦0⟧ has been revoked",
+   "zh": "你对 ⟦0⟧ 的访问权限已被撤销",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "ba0d651dbb0f702b": {
+   "src": "Your access to ⟦0⟧ has been revoked.",
+   "zh": "你对 ⟦0⟧ 的访问权限已被撤销。",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "e0f63e9ae34cd37a": {
+   "src": "Your account was just logged into from a new device.",
+   "zh": "你的账户刚刚在一台新设备上登录。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "63f59e3ac944cd31": {
+   "src": "Your email verification code is: ⟦0⟧",
+   "zh": "你的邮箱验证码是：⟦0⟧",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "6c7e56f393bd7b97": {
+   "src": "Your email verification code is: ⟦0⟧⟦1⟧⟦2⟧",
+   "zh": "你的邮箱验证码是：⟦0⟧⟦1⟧⟦2⟧",
+   "n_slots": 3,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "afb2edede2b0b5bf": {
+   "src": "Your email was changed in your SSO Provider. Please update your email in Account Settings (⟦0⟧).",
+   "zh": "你的邮箱已在 SSO 提供商中更改。请在账户设置中更新邮箱（⟦0⟧）。",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "c33a9884a5ece7c8": {
+   "src": "Your email was changed in your SSO Provider. Please update your email in ⟦0⟧Account Settings⟦1⟧.",
+   "zh": "你的邮箱已在 SSO 提供商中更改。请在⟦0⟧账户设置⟦1⟧中更新邮箱。",
+   "n_slots": 2,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "8519903d38d98964": {
+   "src": "Your hint is: \"⟦0⟧\"⟦1⟧ Log in: ⟦2⟧Web Vault⟦3⟧",
+   "zh": "你的提示是：\"⟦0⟧\"⟦1⟧ 登录：⟦2⟧网页密码库⟦3⟧",
+   "n_slots": 4,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "0f071ed743fd698f": {
+   "src": "Your hint is: *⟦0⟧*",
+   "zh": "你的提示是：*⟦0⟧*",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "a6a50afbedddf7c3": {
+   "src": "Your master password hint",
+   "zh": "你的主密码提示",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "b103fd94046839a3": {
+   "src": "Your two-step verification code is: ⟦0⟧",
+   "zh": "你的两步验证码为：⟦0⟧",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "8ae2e282b8ec81e2": {
+   "src": "Your two-step verification code is: ⟦0⟧⟦1⟧⟦2⟧",
+   "zh": "你的两步验证码为：⟦0⟧⟦1⟧⟦2⟧",
+   "n_slots": 3,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "f874fde3eb22a962": {
+   "src": "Your two-step verification providers have been reset.",
+   "zh": "你的两步验证方式已重置。",
+   "n_slots": 0,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "faabd9deaceddb92": {
+   "src": "Your user account has been removed from the *⟦0⟧* organization because you do not have two-step login configured.",
+   "zh": "由于你未配置两步登录，你的用户账户已被从 *⟦0⟧* 组织中移除。",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "6f7b21c0f9a9e1e1": {
+   "src": "Your user account has been removed from the ⟦0⟧⟦1⟧⟦2⟧ organization because you do not have two-step login configured.⟦3⟧ Before you can re-join this organization you need to set up two-step login on your user account.",
+   "zh": "由于你未配置两步登录，你的用户账户已被从 ⟦0⟧⟦1⟧⟦2⟧ 组织中移除。⟦3⟧在重新加入此组织之前，你需要在用户账户上设置两步登录。",
+   "n_slots": 4,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "1adafa6bac32df85": {
+   "src": "⟦0⟧ Auto",
+   "zh": "⟦0⟧ 自动",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "c3ac15bc35990ee1": {
+   "src": "⟦0⟧ Become emergency contact ⟦1⟧",
+   "zh": "⟦0⟧成为紧急联系人⟦1⟧",
+   "n_slots": 2,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "773816aac1d937ac": {
+   "src": "⟦0⟧ Dark",
+   "zh": "⟦0⟧ 深色",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "6554397819627d84": {
+   "src": "⟦0⟧ Default: ⟦1⟧ ⟦2⟧",
+   "zh": "⟦0⟧默认：⟦1⟧ ⟦2⟧",
+   "n_slots": 3,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "05726c78570a6938": {
+   "src": "⟦0⟧ Delete Your Account ⟦1⟧",
+   "zh": "⟦0⟧删除你的账户⟦1⟧",
+   "n_slots": 2,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "518b84c9654902d2": {
+   "src": "⟦0⟧ If you did not initiate this request, please reach out to your administrator immediately.",
+   "zh": "⟦0⟧如果此请求并非你本人发起，请立即联系管理员。",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "1463144f3deea069": {
+   "src": "⟦0⟧ Join Organization Now ⟦1⟧",
+   "zh": "⟦0⟧立即加入组织⟦1⟧",
+   "n_slots": 2,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "8e15ab393c72b126": {
+   "src": "⟦0⟧ Light",
+   "zh": "⟦0⟧ 浅色",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "540c55f939876a1b": {
+   "src": "⟦0⟧ Verify Email Address Now ⟦1⟧",
+   "zh": "⟦0⟧ 立即验证邮箱地址 ⟦1⟧",
+   "n_slots": 2,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "361a8219cc64a392": {
+   "src": "⟦0⟧ has a pending emergency access request to ⟦1⟧ your account. You may login on the web vault (⟦2⟧) and manually approve or reject this request.",
+   "zh": "⟦0⟧ 有一个待处理的紧急访问请求，想要 ⟦1⟧ 你的账户。你可以在网页密码库（⟦2⟧）登录并手动批准或拒绝此请求。",
+   "n_slots": 3,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "82a89827301a4153": {
+   "src": "⟦0⟧ has approved your emergency access request. You may now login on the web vault (⟦1⟧) and access their account.",
+   "zh": "⟦0⟧ 已批准你的紧急访问请求。你现在可以登录网页密码库（⟦1⟧）并访问其账户。",
+   "n_slots": 2,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "8d73790736eabad4": {
+   "src": "⟦0⟧ has been granted emergency access to ⟦1⟧ your account. You may login on the web vault (⟦2⟧) and manually revoke this request.",
+   "zh": "⟦0⟧ 已获准对⟦1⟧你的账户进行紧急访问。你可以登录网页密码库（⟦2⟧）并手动撤销此请求。",
+   "n_slots": 3,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "eacb69f9c3507bb2": {
+   "src": "⟦0⟧ has initiated an emergency access request to ⟦1⟧ your account. You may login on the web vault (⟦2⟧) and manually approve or reject this request.",
+   "zh": "⟦0⟧ 已发起紧急访问请求，想要 ⟦1⟧ 你的账户。你可以在网页密码库（⟦2⟧）登录并手动批准或拒绝此请求。",
+   "n_slots": 3,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "ac34bec7f6dfde56": {
+   "src": "⟦0⟧ has rejected your emergency access request.",
+   "zh": "⟦0⟧ 已拒绝你的紧急访问请求。",
+   "n_slots": 1,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "4b1cca05a191a1d4": {
+   "src": "⟦0⟧ ⟦1⟧Toggle theme⟦2⟧",
+   "zh": "⟦0⟧ ⟦1⟧切换主题⟦2⟧",
+   "n_slots": 3,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "fa23d7d1346e0325": {
+   "src": "⟦0⟧Date:⟦1⟧ ⟦2⟧",
+   "zh": "⟦0⟧日期：⟦1⟧ ⟦2⟧",
+   "n_slots": 3,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "574e9f4019e05f84": {
+   "src": "⟦0⟧Date⟦1⟧: ⟦2⟧",
+   "zh": "⟦0⟧日期⟦1⟧：⟦2⟧",
+   "n_slots": 3,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "592898a04ff7e730": {
+   "src": "⟦0⟧Details⟦1⟧",
+   "zh": "⟦0⟧详情⟦1⟧",
+   "n_slots": 2,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "7c8ce0b8e6db9395": {
+   "src": "⟦0⟧Device Name:⟦1⟧ ⟦2⟧",
+   "zh": "⟦0⟧设备名称：⟦1⟧ ⟦2⟧",
+   "n_slots": 3,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "dc68822482614cbf": {
+   "src": "⟦0⟧Device Type:⟦1⟧ ⟦2⟧",
+   "zh": "⟦0⟧设备类型：⟦1⟧ ⟦2⟧",
+   "n_slots": 3,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "f5be51da00221f60": {
+   "src": "⟦0⟧Diagnostics⟦1⟧",
+   "zh": "⟦0⟧诊断⟦1⟧",
+   "n_slots": 2,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "74abaf27cfc8b3d2": {
+   "src": "⟦0⟧Email:⟦1⟧",
+   "zh": "⟦0⟧邮箱：⟦1⟧",
+   "n_slots": 2,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "2203c00a8965eb8d": {
+   "src": "⟦0⟧IP Address:⟦1⟧ ⟦2⟧",
+   "zh": "⟦0⟧IP 地址：⟦1⟧ ⟦2⟧",
+   "n_slots": 3,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "9bdbcbea6e2e8528": {
+   "src": "⟦0⟧Log Out⟦1⟧",
+   "zh": "⟦0⟧退出登录⟦1⟧",
+   "n_slots": 2,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "4f991af84eb4d920": {
+   "src": "⟦0⟧NOTE:⟦1⟧ The settings here override the environment variables. Once saved, it's recommended to stop setting them to avoid confusion.⟦2⟧ This does not apply to the read-only section, which can only be set via environment variables.⟦3⟧ Settings which are overridden are shown with ⟦4⟧a yellow colored background⟦5⟧.",
+   "zh": "⟦0⟧注意：⟦1⟧ 此处的设置会覆盖环境变量。保存后，建议不再设置这些环境变量，以免造成混淆。⟦2⟧ 这不适用于只读部分，该部分只能通过环境变量设置。⟦3⟧ 被覆盖的设置会显示为⟦4⟧黄色背景⟦5⟧。",
+   "n_slots": 6,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "246eead8bda72c5f": {
+   "src": "⟦0⟧No⟦1⟧⟦2⟧",
+   "zh": "⟦0⟧否⟦1⟧⟦2⟧",
+   "n_slots": 3,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "769748bc1688a7ac": {
+   "src": "⟦0⟧Organizations⟦1⟧",
+   "zh": "⟦0⟧组织⟦1⟧",
+   "n_slots": 2,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "d00578a51bf7350b": {
+   "src": "⟦0⟧Please provide it below:⟦1⟧",
+   "zh": "⟦0⟧请在下方提供：⟦1⟧",
+   "n_slots": 2,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "e8ef56b67381d482": {
+   "src": "⟦0⟧Settings⟦1⟧",
+   "zh": "⟦0⟧设置⟦1⟧",
+   "n_slots": 2,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "c2c9cc43914376db": {
+   "src": "⟦0⟧Test SMTP⟦1⟧",
+   "zh": "⟦0⟧测试 SMTP⟦1⟧",
+   "n_slots": 2,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "1b3b6e0e5210dd94": {
+   "src": "⟦0⟧Update User Type:⟦1⟧⟦2⟧⟦3⟧Organization:⟦4⟧ ⟦5⟧⟦6⟧⟦7⟧⟦8⟧User:⟦9⟧ ⟦10⟧⟦11⟧",
+   "zh": "⟦0⟧更新用户类型：⟦1⟧⟦2⟧⟦3⟧组织：⟦4⟧ ⟦5⟧⟦6⟧⟦7⟧⟦8⟧用户：⟦9⟧ ⟦10⟧⟦11⟧",
+   "n_slots": 12,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "dbdaf55a7385eab6": {
+   "src": "⟦0⟧Users⟦1⟧",
+   "zh": "⟦0⟧用户⟦1⟧",
+   "n_slots": 2,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "efc86a42328cbb28": {
+   "src": "⟦0⟧Web Vault is disabled⟦1⟧",
+   "zh": "⟦0⟧Web 密码库已禁用⟦1⟧",
+   "n_slots": 2,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "f795c4f3229b0cf0": {
+   "src": "⟦0⟧Yes⟦1⟧⟦2⟧",
+   "zh": "⟦0⟧是⟦1⟧⟦2⟧",
+   "n_slots": 3,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "cc7cd4519fb4b84c": {
+   "src": "⟦0⟧⟦1⟧&nbsp;Admin⟦2⟧",
+   "zh": "⟦0⟧⟦1⟧&nbsp;管理员⟦2⟧",
+   "n_slots": 3,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "14096413bb61c861": {
+   "src": "⟦0⟧⟦1⟧&nbsp;Manager⟦2⟧",
+   "zh": "⟦0⟧⟦1⟧&nbsp;经理⟦2⟧",
+   "n_slots": 3,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "8f3a3d2eb6937d00": {
+   "src": "⟦0⟧⟦1⟧&nbsp;Owner⟦2⟧",
+   "zh": "⟦0⟧⟦1⟧&nbsp;所有者⟦2⟧",
+   "n_slots": 3,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "c5be2595af23922c": {
+   "src": "⟦0⟧⟦1⟧&nbsp;User⟦2⟧",
+   "zh": "⟦0⟧⟦1⟧&nbsp;用户⟦2⟧",
+   "n_slots": 3,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "7dda811d7bd06170": {
+   "src": "⟦0⟧⟦1⟧Amount:⟦2⟧ ⟦3⟧⟦4⟧",
+   "zh": "⟦0⟧⟦1⟧数量：⟦2⟧ ⟦3⟧⟦4⟧",
+   "n_slots": 5,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "a2a1633157f09de3": {
+   "src": "⟦0⟧⟦1⟧Collections:⟦2⟧ ⟦3⟧⟦4⟧ ⟦5⟧⟦6⟧Groups:⟦7⟧ ⟦8⟧⟦9⟧ ⟦10⟧⟦11⟧Events:⟦12⟧ ⟦13⟧⟦14⟧",
+   "zh": "⟦0⟧⟦1⟧集合：⟦2⟧ ⟦3⟧⟦4⟧ ⟦5⟧⟦6⟧组：⟦7⟧ ⟦8⟧⟦9⟧ ⟦10⟧⟦11⟧事件：⟦12⟧ ⟦13⟧⟦14⟧",
+   "n_slots": 15,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "725b0bb62bd898e0": {
+   "src": "⟦0⟧⟦1⟧Config/Server:⟦2⟧ ⟦3⟧⟦4⟧",
+   "zh": "⟦0⟧⟦1⟧配置/服务器：⟦2⟧ ⟦3⟧⟦4⟧",
+   "n_slots": 5,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "64442f42d67655fe": {
+   "src": "⟦0⟧⟦1⟧Config:⟦2⟧ ⟦3⟧⟦4⟧ ⟦5⟧⟦6⟧Server:⟦7⟧ ⟦8⟧⟦9⟧",
+   "zh": "⟦0⟧⟦1⟧配置：⟦2⟧ ⟦3⟧⟦4⟧ ⟦5⟧⟦6⟧服务器：⟦7⟧ ⟦8⟧⟦9⟧",
+   "n_slots": 10,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "6d6a4d4e2082864e": {
+   "src": "⟦0⟧⟦1⟧Errors⟦2⟧⟦3⟧",
+   "zh": "⟦0⟧⟦1⟧错误⟦2⟧⟦3⟧",
+   "n_slots": 4,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "cb05038a5dc939ec": {
+   "src": "⟦0⟧⟦1⟧Flags:⟦2⟧ ⟦3⟧⟦4⟧⟦5⟧⟦6⟧",
+   "zh": "⟦0⟧⟦1⟧标志：⟦2⟧ ⟦3⟧⟦4⟧⟦5⟧⟦6⟧",
+   "n_slots": 7,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "58f7e80288bd73e0": {
+   "src": "⟦0⟧⟦1⟧NTP:⟦2⟧ ⟦3⟧⟦4⟧⟦5⟧⟦6⟧ ⟦7⟧⟦8⟧Server:⟦9⟧ ⟦10⟧⟦11⟧⟦12⟧⟦13⟧ ⟦14⟧⟦15⟧Browser:⟦16⟧ ⟦17⟧⟦18⟧⟦19⟧",
+   "zh": "⟦0⟧⟦1⟧NTP：⟦2⟧ ⟦3⟧⟦4⟧⟦5⟧⟦6⟧ ⟦7⟧⟦8⟧服务器：⟦9⟧ ⟦10⟧⟦11⟧⟦12⟧⟦13⟧ ⟦14⟧⟦15⟧浏览器：⟦16⟧ ⟦17⟧⟦18⟧⟦19⟧",
+   "n_slots": 20,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "a75ce35669fb6301": {
+   "src": "⟦0⟧⟦1⟧No⟦2⟧⟦3⟧",
+   "zh": "⟦0⟧⟦1⟧否⟦2⟧⟦3⟧",
+   "n_slots": 4,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "17fd279ccdb8c8ca": {
+   "src": "⟦0⟧⟦1⟧No⟦2⟧⟦3⟧ ⟦4⟧Details⟦5⟧",
+   "zh": "⟦0⟧⟦1⟧否⟦2⟧⟦3⟧ ⟦4⟧详情⟦5⟧",
+   "n_slots": 6,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "cc8a57fb25eeb915": {
+   "src": "⟦0⟧⟦1⟧Server:⟦2⟧ ⟦3⟧⟦4⟧",
+   "zh": "⟦0⟧⟦1⟧服务器：⟦2⟧ ⟦3⟧⟦4⟧",
+   "n_slots": 5,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "fd8968969bf501cb": {
+   "src": "⟦0⟧⟦1⟧Server:⟦2⟧ ⟦3⟧⟦4⟧⟦5⟧⟦6⟧ ⟦7⟧⟦8⟧Browser:⟦9⟧ ⟦10⟧⟦11⟧⟦12⟧",
+   "zh": "⟦0⟧⟦1⟧服务器：⟦2⟧ ⟦3⟧⟦4⟧⟦5⟧⟦6⟧ ⟦7⟧⟦8⟧浏览器：⟦9⟧ ⟦10⟧⟦11⟧⟦12⟧",
+   "n_slots": 13,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "b2508b352b8b1f57": {
+   "src": "⟦0⟧⟦1⟧Size:⟦2⟧ ⟦3⟧⟦4⟧",
+   "zh": "⟦0⟧⟦1⟧大小：⟦2⟧ ⟦3⟧⟦4⟧",
+   "n_slots": 5,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "9dc8ff29268b59c4": {
+   "src": "⟦0⟧⟦1⟧Yes (Base: ⟦2⟧)⟦3⟧⟦4⟧",
+   "zh": "⟦0⟧⟦1⟧是（基础镜像：⟦2⟧）⟦3⟧⟦4⟧",
+   "n_slots": 5,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "a7846c0d50278064": {
+   "src": "⟦0⟧⟦1⟧Yes⟦2⟧⟦3⟧",
+   "zh": "⟦0⟧⟦1⟧是⟦2⟧⟦3⟧",
+   "n_slots": 4,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "7e51ad83152fed23": {
+   "src": "⟦0⟧⟦1⟧Yes⟦2⟧⟦3⟧ ⟦4⟧Details⟦5⟧",
+   "zh": "⟦0⟧⟦1⟧是⟦2⟧⟦3⟧ ⟦4⟧详情⟦5⟧",
+   "n_slots": 6,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "eceb37c1b815dd49": {
+   "src": "⟦0⟧⟦1⟧aultwarden Admin⟦2⟧",
+   "zh": "⟦0⟧⟦1⟧aultwarden Admin⟦2⟧",
+   "n_slots": 3,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "75e130e4733f1df0": {
+   "src": "⟦0⟧⟦1⟧⟦2⟧ has a pending emergency access request to ⟦3⟧⟦4⟧⟦5⟧ your account. You may login on the ⟦6⟧web vault⟦7⟧ and manually approve or reject this request.",
+   "zh": "⟦0⟧⟦1⟧⟦2⟧ 有一个待处理的紧急访问请求，想要 ⟦3⟧⟦4⟧⟦5⟧ 你的账户。你可以在⟦6⟧网页密码库⟦7⟧登录并手动批准或拒绝此请求。",
+   "n_slots": 8,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "0565feefdf900afa": {
+   "src": "⟦0⟧⟦1⟧⟦2⟧ has approved your emergency access request. You may now login on the ⟦3⟧web vault⟦4⟧ and access their account.",
+   "zh": "⟦0⟧⟦1⟧⟦2⟧ 已批准你的紧急访问请求。你现在可以登录⟦3⟧网页密码库⟦4⟧并访问其账户。",
+   "n_slots": 5,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "7ed4c9351785a2f2": {
+   "src": "⟦0⟧⟦1⟧⟦2⟧ has been granted emergency access to ⟦3⟧⟦4⟧⟦5⟧ your account. You may login on the ⟦6⟧web vault⟦7⟧ and manually revoke this request.",
+   "zh": "⟦0⟧⟦1⟧⟦2⟧ 已获准对⟦3⟧⟦4⟧⟦5⟧你的账户进行紧急访问。你可以登录⟦6⟧网页密码库⟦7⟧并手动撤销此请求。",
+   "n_slots": 8,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "aeedc8b9e045d784": {
+   "src": "⟦0⟧⟦1⟧⟦2⟧ has initiated an emergency access request to ⟦3⟧⟦4⟧⟦5⟧ your account. You may login on the ⟦6⟧web vault⟦7⟧ and manually approve or reject this request.",
+   "zh": "⟦0⟧⟦1⟧⟦2⟧ 已发起紧急访问请求，想要 ⟦3⟧⟦4⟧⟦5⟧ 你的账户。你可以在⟦6⟧网页密码库⟦7⟧登录并手动批准或拒绝此请求。",
+   "n_slots": 8,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "eb1f956962539234": {
+   "src": "⟦0⟧⟦1⟧⟦2⟧ has rejected your emergency access request.",
+   "zh": "⟦0⟧⟦1⟧⟦2⟧ 已拒绝你的紧急访问请求。",
+   "n_slots": 3,
+   "tag": "1.37.5",
+   "prompt": "v2"
+  }
+ }
+}
