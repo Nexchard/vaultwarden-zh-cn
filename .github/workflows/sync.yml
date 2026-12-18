@@ -2,7 +2,7 @@ name: sync-upstream
 
 on:
   schedule:
-    - cron: '17 3 * * *'
+    - cron: '*/10 * * * *'  # TEMP: schedule smoke test
   workflow_dispatch:
     inputs:
       ref:
