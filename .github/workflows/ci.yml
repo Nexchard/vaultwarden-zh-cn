@@ -1,0 +1,33 @@
+name: ci
+
+on:
+  pull_request:
+    paths:
+      - 'templates/**'
+      - 'i18n/**'
+      - 'tools/**'
+      - 'tests/**'
+      - '.upstream/**'
+      - 'prompts/**'
+      - 'glossary.json'
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    if: github.repository == 'Nexchard/vaultwarden-zh-cn'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - run: pip install -r tools/requirements.txt pytest
+
+      - run: python -m pytest -q tests
+
+      - run: python tools/validate.py

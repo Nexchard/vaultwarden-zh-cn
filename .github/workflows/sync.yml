@@ -1,0 +1,56 @@
+name: sync-upstream
+
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: 'upstream tag or commit (empty = latest release)'
+        default: ''
+      force_all:
+        description: 'ignore translation memory and retranslate everything'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: sync-upstream
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.repository == 'Nexchard/vaultwarden-zh-cn'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - run: pip install -r tools/requirements.txt pytest
+
+      - run: python -m pytest -q tests
+
+      - id: sync
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+          LLM_EXTRA_HEADERS: ${{ vars.LLM_EXTRA_HEADERS }}
+        run: |
+          python tools/sync.py --ref "${{ inputs.ref }}" ${{ inputs.force_all && '--force-all' || '' }}
+
+      - name: Open PR
+        if: steps.sync.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: sync/${{ steps.sync.outputs.tag }}
+          TAG: ${{ steps.sync.outputs.tag }}
+        run: bash tools/open_pr.sh

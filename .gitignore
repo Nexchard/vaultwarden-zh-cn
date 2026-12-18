@@ -1,0 +1,7 @@
+.venv/
+.dryrun/
+__pycache__/
+*.pyc
+.pytest_cache/
+REPORT.md
+templates.tar.gz
