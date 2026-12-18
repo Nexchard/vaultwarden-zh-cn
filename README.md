@@ -2,7 +2,7 @@
 
 Vaultwarden 管理面板（admin）与邮件模板的简体中文翻译。**跟随上游 release 自动同步**，不手工维护。
 
-- 当前同步上游：[1.37.5](https://github.com/dani-garcia/vaultwarden/releases/tag/1.37.5)（2026-12-18 02:16 UTC）
+- 当前同步上游：[1.37.5](https://github.com/dani-garcia/vaultwarden/releases/tag/1.37.5)（2026-12-18 03:22 UTC）
 - 文件数：72（admin 6 / email 65 / 404 1）
 
 ## 这仓库是什么

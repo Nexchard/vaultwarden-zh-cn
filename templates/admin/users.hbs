@@ -10,9 +10,9 @@
                         <th class="vw-sso-identifier">SSO 标识符</th>
                         {{/if}}
                         <th class="vw-created-at">创建时间</th>
-                        <th class="vw-last-active">最后活跃</th>
-                        <th class="vw-entries">条目数</th>
-                        <th class="vw-attachments">附件数</th>
+                        <th class="vw-last-active">最近活跃</th>
+                        <th class="vw-entries">条目</th>
+                        <th class="vw-attachments">附件</th>
                         <th class="vw-organizations">组织</th>
                         <th class="vw-actions text-end">操作</th>
                     </tr>
@@ -30,10 +30,10 @@
                                         <span class="badge bg-danger me-2" title="用户已停用">已停用</span>
                                     {{/unless}}
                                     {{#if twoFactorEnabled}}
-                                        <span class="badge bg-success me-2" title="已启用两步验证">2FA</span>
+                                        <span class="badge bg-success me-2" title="已启用两步验证">两步验证</span>
                                     {{/if}}
                                     {{#case _status 1}}
-                                        <span class="badge bg-warning text-dark me-2" title="用户已被邀请">已邀请</span>
+                                        <span class="badge bg-warning text-dark me-2" title="用户已收到邀请">已邀请</span>
                                     {{/case}}
                                     {{#if emailVerified}}
                                         <span class="badge bg-success me-2" title="邮箱已验证">已验证</span>
@@ -96,7 +96,7 @@
 
         <div class="mt-3 clearfix">
             <button type="button" class="btn btn-sm btn-danger" id="updateRevisions"
-                title="强制所有客户端在下次连接时获取新数据。在恢复备份后可用于清除任何过期数据。">
+                title="强制所有客户端在下次连接时获取新数据。恢复备份后可用它清除过期数据。">
                 强制客户端重新同步
             </button>
 

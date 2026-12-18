@@ -7,8 +7,8 @@
                     <tr>
                         <th class="vw-org-details">组织</th>
                         <th class="vw-users">用户</th>
-                        <th class="vw-entries">条目数</th>
-                        <th class="vw-attachments">附件数</th>
+                        <th class="vw-entries">条目</th>
+                        <th class="vw-attachments">附件</th>
                         <th class="vw-misc">其他</th>
                         <th class="vw-actions text-end">操作</th>
                     </tr>
@@ -39,7 +39,7 @@
                             {{/if}}
                         </td>
                         <td>
-                            <span class="d-block"><strong>集合：</strong> {{collection_count}}</span> <span class="d-block"><strong>组：</strong> {{group_count}}</span> <span class="d-block"><strong>事件：</strong> {{event_count}}</span>
+                            <span class="d-block"><strong>集合：</strong> {{collection_count}}</span> <span class="d-block"><strong>群组：</strong> {{group_count}}</span> <span class="d-block"><strong>事件：</strong> {{event_count}}</span>
                         </td>
                         <td class="text-end px-1 small">
                             <button type="button" class="btn btn-sm btn-link p-0 border-0 float-right" vw-delete-organization data-vw-org-uuid="{{id}}" data-vw-org-name="{{name}}" data-vw-billing-email="{{billingEmail}}">删除组织</button><br>

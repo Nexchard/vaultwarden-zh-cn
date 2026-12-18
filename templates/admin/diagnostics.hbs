@@ -6,10 +6,10 @@
         <div class="row">
             <div class="col-md">
                 <dl class="row">
-                    <dt class="col-sm-5">服务器已安装版本
+                    <dt class="col-sm-5">已安装服务器版本
                         <span class="badge bg-success d-none abbr-badge" id="server-success" title="已安装最新版本。">正常</span>
-                        <span class="badge bg-warning text-dark d-none abbr-badge" id="server-warning" title="有可用更新。">更新</span>
-                        <span class="badge bg-info text-dark d-none abbr-badge" id="server-branch" title="这是分支版本。">分支版本</span>
+                        <span class="badge bg-warning text-dark d-none abbr-badge" id="server-warning" title="有可用更新。">可更新</span>
+                        <span class="badge bg-info text-dark d-none abbr-badge" id="server-branch" title="这是分支版本。">分支</span>
                     </dt>
                     <dd class="col-sm-7">
                         <span id="server-installed">{{page_data.current_release}}</span>
@@ -23,7 +23,7 @@
                     {{#if page_data.web_vault_enabled}}
                     <dt class="col-sm-5">Web 已安装
                         <span class="badge bg-success d-none abbr-badge" id="web-success" title="已安装最新版本。">正常</span>
-                        <span class="badge bg-warning text-dark d-none abbr-badge" id="web-warning" title="有可用更新。">更新</span>
+                        <span class="badge bg-warning text-dark d-none abbr-badge" id="web-warning" title="有可用更新。">可更新</span>
                         <span class="badge bg-info text-dark d-none abbr-badge" id="web-prerelease" title="正在使用预发布版本。">预发布</span>
                     </dt>
                     <dd class="col-sm-7">
@@ -50,15 +50,15 @@
             </div>
         </div>
 
-        <h3>检查项</h3>
+        <h3>检查</h3>
         <div class="row">
             <div class="col-md">
                 <dl class="row">
-                    <dt class="col-sm-5">操作系统/架构</dt>
+                    <dt class="col-sm-5">系统/架构</dt>
                     <dd class="col-sm-7">
                         <span class="d-block"><b>{{ page_data.host_os }} / {{ page_data.host_arch }}</b></span>
                     </dd>
-                    <dt class="col-sm-5">运行于容器中</dt>
+                    <dt class="col-sm-5">在容器中运行</dt>
                     <dd class="col-sm-7">
                     {{#if page_data.running_within_container}}
                         <span class="d-block"><b>是（基础镜像：{{ page_data.container_base_image }}）</b></span>
@@ -76,7 +76,7 @@
                         {{/if}}
                     {{~else if (eq page_data.config_file_status "Error")}}
                         <span class="d-inline"><b>错误</b></span>
-                        <span class="badge bg-danger abbr-badge" title="无法加载配置文件，已忽略。请查看服务器日志了解详情。">详情</span>
+                        <span class="badge bg-danger abbr-badge" title="无法加载配置文件，已忽略。查看服务器日志了解详情。">详情</span>
                     {{~else}}
                         <span class="d-inline"><b>否</b></span>
                     {{/if}}
@@ -115,7 +115,7 @@
                         <span class="badge bg-success abbr-badge" title="IP_HEADER 配置似乎有效。">匹配</span>
                     {{/if}}
                     {{#unless page_data.ip_header_match}}
-                        <span class="badge bg-danger abbr-badge" title="IP_HEADER 配置似乎无效。日志中的 IP 可能不正确，请修复。">不匹配</span>
+                        <span class="badge bg-danger abbr-badge" title="IP_HEADER 配置似乎无效。日志中的 IP 可能不准确，请修复。">不匹配</span>
                     {{/unless}}
                     </dt>
                     <dd class="col-sm-7">
@@ -130,7 +130,7 @@
                     {{!-- End if IP Header Exists --}}
                     <dt class="col-sm-5">互联网访问
                     {{#if page_data.has_http_access}}
-                        <span class="badge bg-success abbr-badge" title="可以访问互联网！">正常</span>
+                        <span class="badge bg-success abbr-badge" title="已连接到互联网！">正常</span>
                     {{/if}}
                     {{#unless page_data.has_http_access}}
                         <span class="badge bg-danger abbr-badge" title="似乎无法访问互联网，请修复。">错误</span>
@@ -147,13 +147,13 @@
                     <dt class="col-sm-5">通过代理访问互联网</dt>
                     <dd class="col-sm-7">
                     {{#if page_data.uses_proxy}}
-                        <span class="d-block" title="通过代理访问互联网（已配置 HTTPS_PROXY 或 HTTP_PROXY）。"><b>是</b></span>
+                        <span class="d-block" title="互联网访问通过代理进行（已配置 HTTPS_PROXY 或 HTTP_PROXY）。"><b>是</b></span>
                     {{/if}}
                     {{#unless page_data.uses_proxy}}
                         <span class="d-block" title="可直接访问互联网，未配置出站代理。"><b>否</b></span>
                     {{/unless}}
                     </dd>
-                    <dt class="col-sm-5">Websocket 已启用
+                    <dt class="col-sm-5">已启用 Websocket
                         {{#if page_data.enable_websocket}}
                         <span class="badge bg-success d-none abbr-badge" id="websocket-success" title="Websocket 连接正常。">正常</span>
                         <span class="badge bg-danger d-none abbr-badge" id="websocket-error" title="Websocket 连接错误，请检查反向代理配置！">错误</span>
@@ -168,7 +168,7 @@
                     {{/unless}}
                     </dd>
 
-                    <dt class="col-sm-5">DNS (github.com)
+                    <dt class="col-sm-5">DNS（github.com）
                         <span class="badge bg-success d-none abbr-badge" id="dns-success" title="DNS 解析正常！">正常</span>
                         <span class="badge bg-danger d-none abbr-badge" id="dns-warning" title="DNS 解析失败，请修复。">错误</span>
                     </dt>
@@ -184,11 +184,11 @@
                         <span><b>服务器：</b> {{page_data.server_time_local}}</span>
                     </dd>
                     <dt class="col-sm-5">日期与时间（UTC）
-                        <span class="badge bg-success d-none abbr-badge" id="time-success" title="服务器与浏览器时间相差在 15 秒以内。">服务器/浏览器正常</span>
+                        <span class="badge bg-success d-none abbr-badge" id="time-success" title="服务器与浏览器时间相差不超过 15 秒。">服务器/浏览器正常</span>
                         <span class="badge bg-danger d-none abbr-badge" id="time-warning" title="服务器与浏览器时间相差超过 15 秒。">服务器/浏览器错误</span>
-                        <span class="badge bg-success d-none abbr-badge" id="ntp-server-success" title="服务器与 NTP 时间相差在 15 秒以内。">服务器 NTP 正常</span>
+                        <span class="badge bg-success d-none abbr-badge" id="ntp-server-success" title="服务器与 NTP 时间相差不超过 15 秒。">服务器 NTP 正常</span>
                         <span class="badge bg-danger d-none abbr-badge" id="ntp-server-warning" title="服务器与 NTP 时间相差超过 15 秒。">服务器 NTP 错误</span>
-                        <span class="badge bg-success d-none abbr-badge" id="ntp-browser-success" title="浏览器与 NTP 时间相差在 15 秒以内。">浏览器 NTP 正常</span>
+                        <span class="badge bg-success d-none abbr-badge" id="ntp-browser-success" title="浏览器与 NTP 时间相差不超过 15 秒。">浏览器 NTP 正常</span>
                         <span class="badge bg-danger d-none abbr-badge" id="ntp-browser-warning" title="浏览器与 NTP 时间相差超过 15 秒。">浏览器 NTP 错误</span>
                     </dt>
                     <dd class="col-sm-7">
@@ -196,10 +196,10 @@
                     </dd>
 
                     <dt class="col-sm-5">域名配置
-                        <span class="badge bg-success d-none abbr-badge" id="domain-success" title="domain 变量与浏览器地址一致，配置似乎正确。">匹配</span>
-                        <span class="badge bg-danger d-none abbr-badge" id="domain-warning" title="域变量与浏览器位置不匹配。&#013;&#010;域变量似乎未正确配置。&#013;&#010;某些功能可能无法正常工作！">不匹配</span>
-                        <span class="badge bg-success d-none abbr-badge" id="https-success" title="已配置使用 HTTPS">HTTPS</span>
-                        <span class="badge bg-danger d-none abbr-badge" id="https-warning" title="未配置使用 HTTPS。&#013;&#010;某些功能可能无法正常工作！">未启用 HTTPS</span>
+                        <span class="badge bg-success d-none abbr-badge" id="domain-success" title="domain 变量与浏览器地址一致，配置看起来正确。">匹配</span>
+                        <span class="badge bg-danger d-none abbr-badge" id="domain-warning" title="域名变量与浏览器位置不匹配。&#013;&#010;域名变量似乎配置不正确。&#013;&#010;部分功能可能无法正常工作！">不匹配</span>
+                        <span class="badge bg-success d-none abbr-badge" id="https-success" title="已配置为使用 HTTPS">HTTPS</span>
+                        <span class="badge bg-danger d-none abbr-badge" id="https-warning" title="未配置使用 HTTPS。&#013;&#010;部分功能可能无法正常工作！">未使用 HTTPS</span>
                     </dt>
                     <dd class="col-sm-7">
                         <span id="domain-server" class="d-block"><b>服务器：</b> <span id="domain-server-string">{{page_data.admin_url}}</span></span> <span id="domain-browser" class="d-block"><b>浏览器：</b> <span id="domain-browser-string"></span></span>
@@ -207,14 +207,14 @@
 
                     <dt class="col-sm-5">HTTP 响应验证
                         <span class="badge bg-success d-none abbr-badge" id="http-response-success" title="所有标头和 HTTP 请求响应似乎都正常。">正常</span>
-                        <span class="badge bg-danger d-none abbr-badge" id="http-response-warning" title="某些标头或 HTTP 请求响应返回了无效数据！">错误</span>
+                        <span class="badge bg-danger d-none abbr-badge" id="http-response-warning" title="部分标头或 HTTP 请求响应返回了无效数据！">错误</span>
                     </dt>
                     <dd class="col-sm-7">
                         <span id="http-response-errors" class="d-block"></span>
                     </dd>
                     {{#if page_data.invalid_feature_flags}}
-                    <dt class="col-sm-5">无效功能标志
-                        <span class="badge bg-warning text-dark abbr-badge" id="feature-flag-warning" title="某些功能标志无效或已过时！">警告</span>
+                    <dt class="col-sm-5">无效的功能标志
+                        <span class="badge bg-warning text-dark abbr-badge" id="feature-flag-warning" title="部分功能标志无效或已过时！">警告</span>
                     </dt>
                     <dd class="col-sm-7">
                         <span id="feature-flags" class="d-block"><b>标志：</b> <span id="feature-flags-string">{{page_data.invalid_feature_flags}}</span></span>
@@ -229,17 +229,17 @@
             <div class="col-md">
                 <dl class="row">
                     <dd class="col-sm-12">
-                        如果需要支持，请先查看以下链接再创建新 issue：<a href="https://vaultwarden.discourse.group/" target="_blank" rel="noreferrer noopener">Vaultwarden 论坛</a> | <a href="https://github.com/dani-garcia/vaultwarden/discussions" target="_blank" rel="noreferrer noopener">Github 讨论</a>
+                        如需支持，请先查看以下链接，再创建新问题：<a href="https://vaultwarden.discourse.group/" target="_blank" rel="noreferrer noopener">Vaultwarden 论坛</a> | <a href="https://github.com/dani-garcia/vaultwarden/discussions" target="_blank" rel="noreferrer noopener">Github 讨论区</a>
                     </dd>
                 </dl>
                 <dl class="row">
                     <dd class="col-sm-12">
-                        你可以使用下方按钮预先生成一个字符串，复制/粘贴到论坛或在 Github 上创建新 issue 时使用。<br> 默认情况下我们会尽量隐藏生成的支持字符串中的敏感值，但请确认其中没有你想隐藏的内容！<br>
+                        可使用下方按钮预生成一段文本，复制后粘贴到论坛或 Github 的新建问题中。<br>我们会尽量默认隐藏生成的支持文本中最敏感的值，但请确认其中没有你想隐藏的内容！<br>
                     </dd>
                 </dl>
                 <dl class="row">
                     <dt class="col-sm-3">
-                        <button type="button" id="gen-support" class="btn btn-primary">生成支持字符串</button>
+                        <button type="button" id="gen-support" class="btn btn-primary">生成支持文本</button>
                         <br><br>
                         <button type="button" id="copy-support" class="btn btn-info mb-3 d-none">复制到剪贴板</button>
                         <div class="toast-container position-absolute float-start vw-copy-toast">
