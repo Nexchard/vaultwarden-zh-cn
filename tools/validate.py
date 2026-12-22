@@ -14,6 +14,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 
 import extract as E  # noqa: E402
+import review as RV  # noqa: E402
 import terms  # noqa: E402
 
 ROOT = HERE.parent
@@ -106,6 +107,9 @@ def check(root: Path | None = None, verbose: bool = True):
                 errs.append(f"V7 {rel}: no TM entry for {x.protected[:50]!r}")
             elif str(e["zh"]) == x.protected:
                 warns.append(f"V10 {rel}: untranslated? {x.protected[:70]!r}")
+            else:
+                for tok in RV.residue(str(e["zh"])):
+                    warns.append(f"V11 {rel}: leftover English {tok!r} in {str(e['zh'])[:60]!r}")
 
         # V5 email separator / subject rules
         if SEP in en:

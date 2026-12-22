@@ -29,6 +29,7 @@ sys.path.insert(0, str(HERE))
 import extract as E  # noqa: E402
 import llm  # noqa: E402
 import report as R  # noqa: E402
+import review as RV  # noqa: E402
 import terms  # noqa: E402
 import validate as V  # noqa: E402
 
@@ -286,8 +287,22 @@ def main() -> int:
         for i, (rel, u) in enumerate(misses)
     ]
     zh_map: dict[str, str] = {}
+    review_rows: list[dict] = []
     if payload:
         zh_map = translate(payload, system)
+        zh_map, review_rows = RV.review(payload, zh_map)
+        if review_rows:
+            n_fixed = sum(r["status"] == "fixed" for r in review_rows)
+            n_flag = sum(r["status"] == "flag" for r in review_rows)
+            n_unrev = sum(r["status"] == "unreviewed" for r in review_rows)
+            log(f"review: {len(review_rows)} units (ok {len(review_rows) - n_fixed - n_flag - n_unrev}, "
+                f"fixed {n_fixed}, flag {n_flag}, unreviewed {n_unrev})")
+            for r in review_rows:
+                if r["status"] == "fixed":
+                    log(f"  [fixed] {r['file']}: {r['zh_old'][:40]!r} → {r['zh_new'][:40]!r}"
+                        f" ({r['issue']}: {r['note'][:60]})")
+                elif r["status"] == "flag":
+                    log(f"  [flag]  {r['file']}: {r['zh_old'][:50]!r} ({r['issue']}: {r['note'][:60]})")
         for i, (rel, u) in enumerate(misses):
             zh = zh_map[str(i)]
             tm[u.key] = {"src": u.protected, "zh": zh, "n_slots": len(u.slots), "tag": tag,
@@ -367,7 +382,7 @@ def main() -> int:
              "del": sum(c["kind"] == "D" for c in changes)}
     (out_root / "UPSTREAM_VERSION").write_text(tag + "\n", encoding="utf-8")
     (out_root / "README.md").write_text(R.build_readme(state, sorted(new_files)), encoding="utf-8")
-    (out_root / "REPORT.md").write_text(R.build_report(state, stats, changes), encoding="utf-8")
+    (out_root / "REPORT.md").write_text(R.build_report(state, stats, changes, review_rows), encoding="utf-8")
 
     # ---- validate -----------------------------------------------------------------
     errs, warns = V.check(out_root)

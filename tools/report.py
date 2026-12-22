@@ -51,15 +51,16 @@ services:
 ```
 templates/              译文（镜像上游 src/static/templates 的相对路径）
 i18n/zh-CN.json         翻译记忆：{{sha1(原文): {{src, zh, tag}}}}
-glossary.json           术语表 + 不译清单
+glossary.json           术语表 + 不译清单 + keep_english（允许保留英文的词）
 .upstream/              英文基线快照 + state.json（当前 tag / commit / 文件哈希）
 prompts/zh-CN.md        翻译用的 system prompt（有版本号）
-tools/                  extract / llm / validate / sync / report
+prompts/review-zh-CN.md 译文复核的 system prompt（次轮 AI 审查 + 修订）
+tools/                  extract / llm / review / validate / sync / report
 ```
 
 ## 自动同步怎么工作
 
-`daily 03:17 UTC` 或手动 `workflow_dispatch`：取上游最新 release tag → 抽单元 → 查翻译记忆（命中直接填）→ 未命中批量送 LLM → 以英文原文件为底稿写回 → 跑硬校验 → 开 PR（正文有中英对照表）。详见 `.github/workflows/sync.yml`。
+`daily 03:17 UTC` 或手动 `workflow_dispatch`：取上游最新 release tag → 抽单元 → 查翻译记忆（命中直接填）→ 未命中批量送 LLM → **新译文再送 LLM 复核**（可自动修订，存疑的列在 PR 正文待人工确认）→ 以英文原文件为底稿写回 → 跑硬校验 → 开 PR（正文有中英对照表 + 复核结果）。复核 prompt 在 `prompts/review-zh-CN.md`（版本号 `# prompt: vN`）。详见 `.github/workflows/sync.yml`。
 
 ## 许可
 
@@ -77,7 +78,10 @@ def build_readme(state: dict, files: list[str]) -> str:
     )
 
 
-def build_report(state: dict, stats: dict, changes: list[dict]) -> str:
+def build_report(state: dict, stats: dict, changes: list[dict], review: list[dict] | None = None) -> str:
+    def esc(s) -> str:
+        return str(s).replace("|", "\\|").replace("`", "′")[:110]
+
     L = []
     L.append(f"## 同步上游 v{state['tag']}")
     L.append("")
@@ -99,7 +103,6 @@ def build_report(state: dict, stats: dict, changes: list[dict]) -> str:
         n = 0
         for c in new_rows:
             for en, zh in c["new_units"]:
-                esc = lambda s: str(s).replace("|", "\\|").replace("`", "′")[:90]  # noqa: E731
                 L.append(f"| `{c['file']}` | {esc(en)} | {esc(zh)} |")
                 n += 1
                 if n >= 60:
@@ -108,6 +111,49 @@ def build_report(state: dict, stats: dict, changes: list[dict]) -> str:
                 L.append("| … | （省略） | |")
                 break
         L.append("")
+
+    if review:
+        fixed = [r for r in review if r.get("status") == "fixed"]
+        flagged = [r for r in review if r.get("status") == "flag"]
+        unreviewed = [r for r in review if r.get("status") == "unreviewed"]
+        okn = len(review) - len(fixed) - len(flagged) - len(unreviewed)
+        L.append("### AI 复核（本次新译单元）")
+        L.append("")
+        L.append(
+            f"- 复核 {len(review)} 条：通过 {okn} · 自动修订 {len(fixed)} · "
+            f"待人工确认 {len(flagged)} · 未复核 {len(unreviewed)}"
+        )
+        L.append("")
+        if fixed:
+            L.append("#### 自动修订（已写入译文，请过目）")
+            L.append("")
+            L.append("| 文件 | 英文 | 原译文 | 修订后 | 说明 |")
+            L.append("|---|---|---|---|---|")
+            for r in fixed:
+                L.append(
+                    f"| `{r['file']}` | {esc(r['en'])} | {esc(r['zh_old'])} | "
+                    f"{esc(r['zh_new'])} | {esc(r.get('note', ''))} |"
+                )
+            L.append("")
+        if flagged:
+            L.append("#### ⚠ 待人工确认（保留原译文）")
+            L.append("")
+            L.append("| 文件 | 英文 | 当前译文 | 问题 | 说明 |")
+            L.append("|---|---|---|---|---|")
+            for r in flagged:
+                L.append(
+                    f"| `{r['file']}` | {esc(r['en'])} | {esc(r['zh_old'])} | "
+                    f"{esc(r.get('issue', ''))} | {esc(r.get('note', ''))} |"
+                )
+            L.append("")
+        if unreviewed:
+            L.append("#### 未复核（复核模型调用失败，以下译文未经 AI 复核，请人工过一遍）")
+            L.append("")
+            L.append("| 文件 | 英文 | 译文 |")
+            L.append("|---|---|---|")
+            for r in unreviewed:
+                L.append(f"| `{r['file']}` | {esc(r['en'])} | {esc(r['zh_old'])} |")
+            L.append("")
 
     L.append("### 文件变更")
     L.append("")
@@ -118,7 +164,7 @@ def build_report(state: dict, stats: dict, changes: list[dict]) -> str:
     if not changes:
         L.append("| - | 无内容变化 |")
     L.append("")
-    L.append("校验：`tools/validate.py` V1–V10 通过 ✅")
+    L.append("校验：`tools/validate.py` V1–V11 通过 ✅")
     L.append("")
     L.append("覆盖范围：模板文本；不含 `admin_*.js` 弹窗/toast，不含 Web Vault。")
     L.append("")

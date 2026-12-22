@@ -44,15 +44,16 @@ services:
 ```
 templates/              译文（镜像上游 src/static/templates 的相对路径）
 i18n/zh-CN.json         翻译记忆：{sha1(原文): {src, zh, tag}}
-glossary.json           术语表 + 不译清单
+glossary.json           术语表 + 不译清单 + keep_english（允许保留英文的词）
 .upstream/              英文基线快照 + state.json（当前 tag / commit / 文件哈希）
 prompts/zh-CN.md        翻译用的 system prompt（有版本号）
-tools/                  extract / llm / validate / sync / report
+prompts/review-zh-CN.md 译文复核的 system prompt（次轮 AI 审查 + 修订）
+tools/                  extract / llm / review / validate / sync / report
 ```
 
 ## 自动同步怎么工作
 
-`daily 03:17 UTC` 或手动 `workflow_dispatch`：取上游最新 release tag → 抽单元 → 查翻译记忆（命中直接填）→ 未命中批量送 LLM → 以英文原文件为底稿写回 → 跑硬校验 → 开 PR（正文有中英对照表）。详见 `.github/workflows/sync.yml`。
+`daily 03:17 UTC` 或手动 `workflow_dispatch`：取上游最新 release tag → 抽单元 → 查翻译记忆（命中直接填）→ 未命中批量送 LLM → **新译文再送 LLM 复核**（可自动修订，存疑的列在 PR 正文待人工确认）→ 以英文原文件为底稿写回 → 跑硬校验 → 开 PR（正文有中英对照表 + 复核结果）。复核 prompt 在 `prompts/review-zh-CN.md`（版本号 `# prompt: vN`）。详见 `.github/workflows/sync.yml`。
 
 ## 许可
 

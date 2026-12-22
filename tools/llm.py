@@ -43,10 +43,10 @@ def _endpoint() -> tuple[str, str, str, dict]:
 
 
 def chat(messages: list[dict], *, temperature: float = 0.0, json_mode: bool = True,
-         timeout: int = 240, retries: int = 3) -> str:
-    base, model, _key, headers = _endpoint()
+         timeout: int = 240, retries: int = 3, model: str | None = None) -> str:
+    base, default_model, _key, headers = _endpoint()
     url = f"{base}/chat/completions"
-    payload = {"model": model, "temperature": temperature, "messages": messages}
+    payload = {"model": model or default_model, "temperature": temperature, "messages": messages}
     if json_mode:
         payload["response_format"] = {"type": "json_object"}
 
