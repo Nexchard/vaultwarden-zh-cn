@@ -1740,7 +1740,7 @@
   },
   "0e2994585c02946d": {
    "src": "Your Vaultwarden Sends Verification Code",
-   "zh": "您的 Vaultwarden Sends 验证码",
+   "zh": "你的 Vaultwarden 验证码",
    "n_slots": 0,
    "tag": "1.38.0",
    "prompt": "v2"
