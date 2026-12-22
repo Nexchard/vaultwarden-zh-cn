@@ -1367,6 +1367,13 @@
    "tag": "1.37.5",
    "prompt": "v2"
   },
+  "62ff3d137dd4be4d": {
+   "src": "Use this code to access the shared secret in Vaultwarden.",
+   "zh": "使用此验证码访问 Vaultwarden 中的共享密钥。",
+   "n_slots": 0,
+   "tag": "1.38.0",
+   "prompt": "v2"
+  },
   "dd14037fb0aea925": {
    "src": "Use this code to complete logging in with Vaultwarden.",
    "zh": "使用此验证码完成 Vaultwarden 登录。",
@@ -1729,6 +1736,13 @@
    "zh": "邮箱已更改",
    "n_slots": 0,
    "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "0e2994585c02946d": {
+   "src": "Your Vaultwarden Sends Verification Code",
+   "zh": "你的 Vaultwarden 验证码",
+   "n_slots": 0,
+   "tag": "1.38.0",
    "prompt": "v2"
   },
   "27a8b636102e9cc0": {
@@ -2100,6 +2114,13 @@
    "zh": "⟦0⟧⟦1⟧&nbsp;管理员⟦2⟧",
    "n_slots": 3,
    "tag": "1.37.5",
+   "prompt": "v2"
+  },
+  "629ffee58d89b144": {
+   "src": "⟦0⟧⟦1⟧&nbsp;Custom⟦2⟧",
+   "zh": "⟦0⟧⟦1⟧&nbsp;自定义⟦2⟧",
+   "n_slots": 3,
+   "tag": "1.38.0",
    "prompt": "v2"
   },
   "14096413bb61c861": {
