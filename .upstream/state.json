@@ -1,7 +1,7 @@
 {
- "tag": "1.37.5",
- "sha": "6ed6921cc2b0e03b4d74189574d2a5e71c512e97",
- "synced_at": "2026-12-18 02:16 UTC",
+ "tag": "1.38.0",
+ "sha": "d9c15a57f626348db121e48341e2a4c6b56b5547",
+ "synced_at": "2026-12-22 01:33 UTC",
  "prompt": "v2",
  "files": {
   "404.hbs": "2aaf8b7fcdcc01d2",
@@ -10,7 +10,7 @@
   "admin/login.hbs": "aa0da13351cfcf7b",
   "admin/organizations.hbs": "83fb8fe048ff9c45",
   "admin/settings.hbs": "ca9d27934dfc0f03",
-  "admin/users.hbs": "0a244b2e3b2672a4",
+  "admin/users.hbs": "4dff194f9aba45ce",
   "email/admin_account_recovery.hbs": "d6b958e05d61dde2",
   "email/admin_account_recovery.html.hbs": "c60942e45fafff9a",
   "email/change_email.hbs": "5861ab6b746ed4e5",
@@ -64,6 +64,8 @@
   "email/send_org_invite.html.hbs": "9e0082ec0d1b0e41",
   "email/send_single_org_removed_from_org.hbs": "e4f6afeb61b5afa4",
   "email/send_single_org_removed_from_org.html.hbs": "34d5cd2dce1f80cf",
+  "email/sends_otp.hbs": "fb6247c74996549c",
+  "email/sends_otp.html.hbs": "ca8ab16746d24e5d",
   "email/smtp_test.hbs": "79b1e99d2a1d9f62",
   "email/smtp_test.html.hbs": "5ce3c47e249bf7df",
   "email/sso_change_email.hbs": "430e81c865603758",
