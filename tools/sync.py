@@ -14,10 +14,12 @@ import io
 import json
 import os
 import re
+import subprocess
 import sys
 import tarfile
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -48,24 +50,68 @@ def http_get(url: str, timeout: int = 180) -> bytes:
         return r.read()
 
 
+def gh_token() -> str:
+    return os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or ""
+
+
 def api_json(url: str):
+    headers = {"User-Agent": UA}
+    tok = gh_token()
+    if tok:
+        headers["Authorization"] = f"Bearer {tok}"
     try:
-        return json.loads(http_get(url, timeout=60))
+        req = urllib.request.Request(url, headers=headers)
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.loads(r.read())
     except Exception as e:  # noqa: BLE001
         log(f"  (api) {url}: {e}")
         return None
 
 
+def latest_tag() -> str:
+    """Latest upstream release tag without the GitHub API.
+
+    Anonymous api.github.com calls get 60 req/h per IP, and hosted runners share
+    egress IPs → HTTP 403 rate limit exceeded. The releases/latest page 302s to
+    /releases/tag/<tag> and carries no such quota.
+    """
+    url = f"https://github.com/{UPSTREAM}/releases/latest"
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            m = re.search(r"/releases/tag/([^/?#]+)", r.geturl())
+        if m:
+            return urllib.parse.unquote(m.group(1))
+        log(f"  (latest) {url}: no tag in redirect ({r.geturl()})")
+    except Exception as e:  # noqa: BLE001
+        log(f"  (latest) {url}: {e}")
+    rel = api_json(f"https://api.github.com/repos/{UPSTREAM}/releases/latest")
+    if rel and rel.get("tag_name"):
+        return rel["tag_name"]
+    raise SystemExit("cannot resolve latest upstream release")
+
+
+def ref_sha(ref: str) -> str:
+    """Commit sha for a tag/ref via git ls-remote (no API quota); "" if unknown."""
+    try:
+        p = subprocess.run(
+            ["git", "ls-remote", "--tags", f"https://github.com/{UPSTREAM}",
+             f"refs/tags/{ref}", f"refs/tags/{ref}^{{}}"],
+            capture_output=True, text=True, timeout=60, check=False)
+        if p.returncode == 0 and p.stdout.strip():
+            rows = [ln.split() for ln in p.stdout.splitlines() if ln.strip()]
+            peeled = [sha for sha, name in rows if name.endswith("^{}")]
+            return (peeled or [rows[0][0]])[0]
+    except Exception as e:  # noqa: BLE001
+        log(f"  (sha) git ls-remote {ref}: {e}")
+    info = api_json(f"https://api.github.com/repos/{UPSTREAM}/commits/{ref}")
+    return (info or {}).get("sha", "")
+
+
 def resolve_ref(ref: str | None) -> tuple[str, str]:
     """→ (tag, sha). Empty ref = latest release."""
-    if not ref:
-        rel = api_json(f"https://api.github.com/repos/{UPSTREAM}/releases/latest")
-        if not rel:
-            raise SystemExit("cannot resolve latest upstream release")
-        ref = rel["tag_name"]
-    info = api_json(f"https://api.github.com/repos/{UPSTREAM}/commits/{ref}")
-    sha = (info or {}).get("sha", "")
-    return ref, sha
+    tag = ref or latest_tag()
+    return tag, ref_sha(tag)
 
 
 def fetch_templates(ref: str) -> tuple[dict[str, str], str]:
